@@ -13,3 +13,7 @@ Run `python3 build.py` from the project root. The deployable site is in `dist/`.
 - Safari banner: original illustrative AI-generated photography, not a documentary wildlife sighting.
 
 Safari banner image generation brief (built-in image generation): premium wide Sri Lanka travel banner; a Sri Lankan leopard resting on a rugged rock in Yala-style dry-zone woodland at golden hour, subject in the right third, naturally dark forest foliage on the left for live heading overlay, authentic wildlife editorial photography, rich cinematic natural colours, no people, vehicles, violence, embedded text, watermarks or logos. The web asset is `dist/assets/safari-banner.jpg`.
+
+## Seasonal travel guide
+
+The month-by-month travel guide is configured in `content/season-guide.json`. It uses recurring seasonal patterns from Sri Lanka Tourism's [Weather in Sri Lanka](https://www.srilanka.travel/weather-in-sri-lanka) and the [Department of Meteorology](https://www.meteo.gov.lk/). It is a general travel planning guide, not a live forecast. The default selection uses the current month in Sri Lanka, and the map highlights suggested locations rather than weather boundaries. Rebuild after editing the guide data.

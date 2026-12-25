@@ -31,6 +31,7 @@
     qa('[data-filter]').forEach(b=>b.addEventListener('click',()=>{category.value=b.dataset.filter;dest='';limit=6;apply()}));
     qa('[data-category]').forEach(b=>b.addEventListener('click',()=>{clear();category.value=b.dataset.category;apply();gotoTours()}));
     qa('[data-destination]').forEach(b=>b.addEventListener('click',()=>{clear();dest=b.dataset.destination;apply();gotoTours()}));
+    qa('[data-season-destination]').forEach(b=>b.addEventListener('click',()=>{clear();dest=b.dataset.seasonDestination;apply();gotoTours()}));
     reset.addEventListener('click',clear);qa('[data-reset]').forEach(b=>b.addEventListener('click',clear));
     more.addEventListener('click',()=>{limit=cards.length;apply()});
     apply();
@@ -43,6 +44,41 @@
     const detail=event.detail||{};
     openEnquiry(detail.id||'',detail.destination||'');
   });
+  const seasonal=q('#season-guide');
+  if(seasonal){
+    const months=qa('[data-season-month]',seasonal), profiles=qa('[data-season-content]',seasonal), maps=qa('[data-season-map]',seasonal);
+    let chosen=months[0];
+    function selectMonth(button){
+      if(!button)return;
+      chosen=button;
+      months.forEach(b=>{const selected=b===button;b.classList.toggle('is-selected',selected);b.setAttribute('aria-pressed',String(selected))});
+      q('#season-selected-month',seasonal).textContent=button.dataset.seasonName;
+      q('#season-selected-note',seasonal).textContent=button.dataset.seasonNote;
+      profiles.forEach(p=>p.hidden=p.dataset.seasonContent!==button.dataset.seasonProfile);
+      maps.forEach(m=>m.style.display=m.dataset.seasonMap===button.dataset.seasonProfile?'':'none');
+    }
+    months.forEach((button,index)=>{
+      button.addEventListener('click',()=>selectMonth(button));
+      button.addEventListener('keydown',e=>{
+        let next=null;
+        if(e.key==='ArrowRight')next=(index+1)%months.length;
+        if(e.key==='ArrowLeft')next=(index+months.length-1)%months.length;
+        if(e.key==='Home')next=0;
+        if(e.key==='End')next=months.length-1;
+        if(next!==null){e.preventDefault();months[next].focus();selectMonth(months[next])}
+      });
+    });
+    // Open the month currently in Sri Lanka, with January as a static/no-script fallback.
+    let now=new Date().getMonth()+1;
+    try{now=Number(new Intl.DateTimeFormat('en-US',{timeZone:'Asia/Colombo',month:'numeric'}).format(new Date()))}catch(error){}
+    selectMonth(months.find(b=>Number(b.dataset.seasonMonth)===now)||months[0]);
+    function seasonalEnquiry(destination){
+      openEnquiry('',destination);
+      form.elements.preferences.value='I am interested in travelling to Sri Lanka in '+chosen.dataset.seasonName+'. I would like to explore '+destination+' based on the usual seasonal conditions. Please help me plan a suitable itinerary.';
+    }
+    qa('[data-season-plan]',seasonal).forEach(b=>b.addEventListener('click',()=>seasonalEnquiry(b.dataset.seasonPlan)));
+    qa('[data-season-custom]',seasonal).forEach(b=>b.addEventListener('click',()=>seasonalEnquiry(b.dataset.seasonCustom)));
+  }
   const safari=q('[data-safari-scene]'), ticker=q('.ticker-pause');
   if(ticker){
     ticker.addEventListener('click',()=>{

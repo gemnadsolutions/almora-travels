@@ -1,0 +1,62 @@
+{
+  "months": [
+    {"name":"January","short":"Jan","profile":"south-west","hint":"South & west","note":"January is a good starting point for south and west coast holidays. Combine the beaches with heritage towns and inland highlights."},
+    {"name":"February","short":"Feb","profile":"south-west","hint":"South & west","note":"February generally favours the south and west for a beach-focused itinerary; the north and east can still receive northeast monsoon rain."},
+    {"name":"March","short":"Mar","profile":"transition","hint":"Coast & culture","note":"March brings a transition between monsoons. Plan coastal and cultural stops, with flexibility for afternoon showers."},
+    {"name":"April","short":"Apr","profile":"transition","hint":"Coast & culture","note":"April is typically warm and humid. Explore early in the day and allow time for afternoon thunderstorms."},
+    {"name":"May","short":"May","profile":"east","hint":"East coast","note":"May marks the usual start of the southwest monsoon. Consider east coast beaches while keeping an eye on showers in the southwest."},
+    {"name":"June","short":"Jun","profile":"east","hint":"East coast","note":"June often favours the east and northeast coast for beach days, with wetter conditions in the southwest."},
+    {"name":"July","short":"Jul","profile":"east","hint":"East coast","note":"July is typically a good time to explore the east coast and the Cultural Triangle, while the southwest is in its monsoon period."},
+    {"name":"August","short":"Aug","profile":"east","hint":"East coast","note":"August generally remains an east coast travel window. Combine beach time with inland cultural experiences where conditions allow."},
+    {"name":"September","short":"Sep","profile":"east","hint":"East coast","note":"September is normally the last month of the southwest monsoon season. The east can still be a good option before the inter-monsoon transition."},
+    {"name":"October","short":"Oct","profile":"flexible","hint":"Flexible routes","note":"October begins the second inter-monsoon. Rain and thunderstorms are possible across the island, so allow flexible travel days."},
+    {"name":"November","short":"Nov","profile":"flexible","hint":"Flexible routes","note":"November remains an inter-monsoon month. Choose adaptable cultural and nature experiences and check local forecasts before coastal or wildlife activities."},
+    {"name":"December","short":"Dec","profile":"south-west","hint":"South & west","note":"December normally begins the northeast monsoon period. The south and west are often the better coastal choice, while the north and east receive more rain."}
+  ],
+  "profiles": {
+    "south-west": {
+      "season":"Northeast monsoon",
+      "period":"December – February",
+      "weather":"☀",
+      "weather_label":"Drier south & west · wetter north & east",
+      "region":"South & West Coast",
+      "description":"For beach days, coastal towns and relaxed sunset escapes, start with the south and west coast.",
+      "map_places":[["Galle",80.22,6.05],["Mirissa",80.46,5.95],["Bentota",80.00,6.42],["Unawatuna",80.25,6.01]],
+      "destinations":[{"name":"Galle","filter":"Galle"},{"name":"Mirissa","filter":"Mirissa"},{"name":"Bentota","filter":"Bentota"},{"name":"Unawatuna","filter":"Unawatuna"}],
+      "regions":[["South & west","sun","Generally drier","Good coastal choice"],["East & north","rain","Monsoon rain","More frequent rain"],["Inland & hill country","cloud","Variable","Cooler hills; local showers possible"]]
+    },
+    "transition": {
+      "season":"First inter-monsoon",
+      "period":"March – April",
+      "weather":"⛅",
+      "weather_label":"Warm, humid · afternoon thunderstorms",
+      "region":"Cultural Triangle & Coastal Escapes",
+      "description":"Mix ancient sites with coastal experiences. Both coasts can be accessible, but plan outdoor activities around possible showers.",
+      "map_places":[["Sigiriya",80.76,7.96],["Dambulla",80.65,7.87],["Kandy",80.64,7.29],["Galle",80.22,6.05]],
+      "destinations":[{"name":"Sigiriya","filter":"Sigiriya"},{"name":"Dambulla","filter":"Dambulla"},{"name":"Kandy","filter":"Kandy"},{"name":"Galle","filter":"Galle"}],
+      "regions":[["South & west","cloud","Mixed sunshine & showers","Coastal visits possible"],["East & north","cloud","Mixed conditions","Coastal visits possible"],["Inland & hill country","cloud","Warm; afternoon showers","Cultural tours, weather permitting"]]
+    },
+    "east": {
+      "season":"Southwest monsoon",
+      "period":"May – September",
+      "weather":"☀",
+      "weather_label":"Drier east · wetter southwest",
+      "region":"East & Northeast Coast",
+      "description":"Explore the eastern shoreline and coastal towns, with an inland cultural stop as a complement. Custom routes can take you beyond our published itineraries.",
+      "map_places":[["Trincomalee",81.23,8.57],["Pasikuda",81.55,7.92],["Arugam Bay",81.83,6.84],["Sigiriya",80.76,7.96]],
+      "destinations":[{"name":"Trincomalee","custom":true},{"name":"Pasikuda","custom":true},{"name":"Arugam Bay","custom":true},{"name":"Sigiriya","filter":"Sigiriya"}],
+      "regions":[["South & west","rain","Monsoon rain","Sea conditions can be rough"],["East & north","sun","Generally drier","Good eastern coastal choice"],["Inland & hill country","cloud","Drier Cultural Triangle","Western hill slopes may be wet"]]
+    },
+    "flexible": {
+      "season":"Second inter-monsoon",
+      "period":"October – November",
+      "weather":"☔",
+      "weather_label":"Rain spells across the island",
+      "region":"Flexible Inland & Nature Routes",
+      "description":"No region is reliably dry during this transition. Consider cultural stops and flexible nature itineraries, with indoor alternatives and local weather checks.",
+      "map_places":[["Sigiriya",80.76,7.96],["Dambulla",80.65,7.87],["Kandy",80.64,7.29],["Yala",81.47,6.37]],
+      "destinations":[{"name":"Sigiriya","filter":"Sigiriya"},{"name":"Dambulla","filter":"Dambulla"},{"name":"Kandy","filter":"Kandy"},{"name":"Yala","filter":"Yala"}],
+      "regions":[["South & west","rain","Rain & thunderstorms","Flexible coastal plans"],["East & north","rain","Rain & thunderstorms","Flexible coastal plans"],["Inland & hill country","rain","Variable, often wet","Check forecasts and park access"]]
+    }
+  }
+}
