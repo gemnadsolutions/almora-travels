@@ -37,8 +37,47 @@
   }
   const dialog=q('#enquiry-dialog'), form=q('#enquiry-form'), out=q('#enquiry-output'), copy=q('#copy-enquiry');
   let draft='';
-  function openEnquiry(id){q('#enquiry-tour').value=id||'';out.hidden=true;copy.hidden=true;draft=''; dialog.showModal();q('#enquiry-tour').focus()}
+  function openEnquiry(id, destination=''){q('#enquiry-tour').value=id||'';out.hidden=true;copy.hidden=true;draft=''; if(destination)form.elements.preferences.value='I would like to include '+destination+' in a custom Sri Lanka itinerary.'; dialog.showModal();q('#enquiry-tour').focus()}
   qa('[data-enquiry]').forEach(b=>b.addEventListener('click',()=>openEnquiry(b.dataset.enquiry)));
+  document.addEventListener('almora:open-enquiry',event=>{
+    const detail=event.detail||{};
+    openEnquiry(detail.id||'',detail.destination||'');
+  });
+  const safari=q('[data-safari-scene]'), ticker=q('.ticker-pause');
+  if(ticker){
+    ticker.addEventListener('click',()=>{
+      const paused=q('.country-strip').classList.toggle('is-paused');
+      ticker.setAttribute('aria-pressed',String(paused));
+      ticker.setAttribute('aria-label',paused?'Resume country animation':'Pause country animation');
+      ticker.textContent=paused?'▶':'Ⅱ';
+    });
+  }
+  // A restrained scroll-linked parallax effect, without a fixed-background performance penalty.
+  if(safari&&window.matchMedia&&window.matchMedia('(prefers-reduced-motion: no-preference)').matches){
+    let pending=false;
+    function positionSafari(){
+      pending=false;
+      const rect=safari.getBoundingClientRect();
+      if(rect.bottom<0||rect.top>window.innerHeight)return;
+      const range=(window.innerHeight/2-(rect.top+rect.height/2))*0.05;
+      safari.style.setProperty('--safari-shift',Math.min(25,Math.max(-25,range))+'px');
+    }
+    function scheduleSafari(){if(!pending){pending=true;requestAnimationFrame(positionSafari)}}
+    window.addEventListener('scroll',scheduleSafari,{passive:true});
+    window.addEventListener('resize',scheduleSafari,{passive:true});
+    scheduleSafari();
+  }
+
+  qa('[data-map-custom]').forEach(b=>b.addEventListener('click',()=>openEnquiry('',b.dataset.mapCustom)));
+  qa('[data-map-place]').forEach(b=>{
+    const marker=q('[data-geo-marker="'+b.dataset.mapPlace+'"]');
+    if(!marker)return;
+    const highlight=()=>marker.classList.add('is-highlighted');
+    const unhighlight=()=>{if(document.activeElement!==b&&!b.matches(':hover'))marker.classList.remove('is-highlighted')};
+    b.addEventListener('mouseenter',highlight);b.addEventListener('focus',highlight);
+    b.addEventListener('mouseleave',unhighlight);b.addEventListener('blur',unhighlight);
+  });
+
   if(dialog){
     q('.modal-close',dialog).addEventListener('click',()=>dialog.close());
     dialog.addEventListener('click',e=>{if(e.target===dialog){const r=dialog.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)dialog.close()}});
@@ -61,3 +100,4 @@
   }
   const top=q('.top-btn');if(top){const update=()=>top.hidden=window.scrollY<500;window.addEventListener('scroll',update,{passive:true});top.addEventListener('click',()=>window.scrollTo({top:0,behavior:'smooth'}));update()}
 })();
+

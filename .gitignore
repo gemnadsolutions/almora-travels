@@ -1,0 +1,5 @@
+# Local generation originals and system/build caches.
+generated_images/
+.DS_Store
+__pycache__/
+*.pyc

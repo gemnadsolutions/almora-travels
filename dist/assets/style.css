@@ -7,3 +7,203 @@
 @media(max-width:540px){.wrap{width:calc(100% - 28px)}.section{padding:46px 0}.hero{padding:55px 0 22px}.hero h1{font-size:52px}.hero h1 .accent{font-size:45px}.hero-copy .eyebrow{font-size:10px}.hero-copy p{font-size:16px}.hero-links{margin-top:22px}.hero-links .btn{font-size:13px;padding:12px 15px}.finder{grid-template-columns:1fr;gap:9px;margin-top:28px;border-radius:20px}.finder label{padding:0}.finder .btn{width:100%;margin-top:4px}.confidence .proof b{font-size:17px}.confidence .proof{font-size:12px;gap:7px}.confidence .wrap{gap:0}.tour-grid{grid-template-columns:1fr}.tour-image{height:230px}.tour-card-body{padding:18px 20px}.tour-card h3{font-size:23px}.tour-card-foot{flex-wrap:nowrap}.filter-bar{gap:7px}.filter-btn{font-size:12px;padding:8px 12px}.tour-count{margin-left:0;flex-basis:100%;margin-top:5px}.destination-grid{gap:10px}.destination-card{min-height:145px}.tile-copy h3{font-size:21px}.tile-copy span{font-size:12px}.destination-card .tile-copy{padding:12px}.island-visual{min-height:364px}.experience-grid{grid-template-rows:200px 160px 160px;gap:10px}.experience{min-height:0}.experience-copy{padding:13px}.experience h3{font-size:22px}.experience p{font-size:12px}.season-grid{grid-template-columns:1fr 1fr;gap:10px}.season-grid>div:first-child{grid-column:span 2}.season-grid .season-info:last-child{grid-column:span 2}.season-info{padding:13px}.season-info h3{font-size:15px}.season-info p{font-size:12px}.planner{padding:39px 0}.planner-panel{padding:18px}.planner h2{font-size:38px}.steps{gap:8px}.step{padding:11px;min-height:77px}.step span{font-size:14px}.story-photos{gap:7px}.story-photos img{height:150px;border-radius:12px}.benefits{gap:10px;margin-top:28px}.benefit{padding:14px}.benefit h3{font-size:16px}.benefit p{font-size:13px}.cta-section{padding:40px 0}.cta-glass{padding:29px 17px;border-radius:21px}.footer-main{grid-template-columns:1fr 1fr;gap:23px}.footer-main>div:first-child{grid-column:span 2}.footer-bottom{flex-direction:column}.modal-body{padding:20px}.modal-head{padding:18px 20px}.modal-head h2{font-size:25px}.form-row{gap:9px}.detail-hero{min-height:350px}.detail-hero h1{font-size:42px}.detail-hero p{font-size:16px}.detail-hero .wrap{padding:37px 0 30px}.detail-pills span{font-size:12px;padding:7px 10px}.detail-layout{gap:23px}.day-head h2{font-size:35px}.day-card summary{padding:14px 12px;gap:9px}.day-count{font-size:12px;min-width:59px;padding:8px}.day-title{font-size:16px}.day-body{padding:0 14px 14px}.day-body ul{font-size:14px}.side-stack{grid-template-columns:1fr}.route-strip{padding:16px}.route-strip p{font-size:14px}}
 .tile-title,.experience-title{display:block;font-family:var(--serif);font-size:25px;line-height:1.12;font-weight:500;letter-spacing:-.025em}.experience-title{font-size:26px}.experience-desc{display:block;font-size:14px;color:rgba(255,255,255,.86);margin-top:5px;line-height:1.45}.tile-copy>span{display:block}
 @media(max-width:540px){.tile-title{font-size:21px}.experience-title{font-size:22px}.experience-desc{font-size:12px}}
+
+
+/* Destination discovery — geographic coastline, floating interactive location labels. */
+#destinations .island-layout{grid-template-columns:minmax(0,1.16fr) minmax(0,1fr);gap:24px;align-items:stretch}
+#destinations .island-visual{min-height:0;display:flex;flex-direction:column;justify-content:center;align-items:stretch;padding:14px 14px 0;background:radial-gradient(ellipse at 48% 40%,#0b4a4d 0%,#092e3c 55%,#071e2c 100%);border-color:#68c9af52;box-shadow:inset 0 0 50px #07192366,0 14px 36px #0318212b;overflow:hidden}
+.geo-map{position:relative;width:100%;aspect-ratio:1;isolation:isolate;max-width:640px;margin:auto}
+.geo-art{position:absolute;inset:0;width:100%;height:100%;display:block;overflow:visible}
+.geo-radar{stroke:#72d8c5;stroke-opacity:.14;stroke-width:.75;fill:none;stroke-dasharray:3 6}
+.geo-ocean-label,.geo-country-label,.geo-compass text{fill:#7cbaa9;opacity:.77;font-size:8px;letter-spacing:2px;font-family:var(--sans);font-weight:650}
+.geo-country-label{font-size:12px;letter-spacing:3px;fill:#bcf2d9;opacity:.44;text-anchor:middle}
+.geo-compass text{font-size:11px;fill:#c9f7df;opacity:1}
+.geo-leader{fill:none;stroke:#8bdac1;stroke-width:.85;stroke-opacity:.64;stroke-dasharray:3 3}
+.geo-halo{fill:#9bffce;fill-opacity:.17;stroke:#a0f7ce;stroke-opacity:.67;stroke-width:1;transform-box:fill-box;transform-origin:center;animation:geo-pulse 3.4s ease-out infinite;animation-delay:var(--delay)}
+.geo-dot{fill:#baffde;stroke:#eafff1;stroke-width:1.1;filter:drop-shadow(0 0 4px #9bffce)}
+.geo-marker.custom .geo-dot{fill:#ffc98e;stroke:#fff2dc;filter:drop-shadow(0 0 4px #ffc98e)}
+.geo-marker.custom .geo-halo{fill:#ffc98e;stroke:#ffc98e}
+.geo-marker.custom .geo-leader{stroke:#ffc98e}
+.geo-marker.is-highlighted .geo-leader{stroke-opacity:1;stroke-width:1.8;stroke-dasharray:none}
+.geo-marker.is-highlighted .geo-dot{stroke-width:2.3}
+.geo-label{position:absolute;z-index:2;top:var(--y);left:var(--x);transform:translate(-50%,-50%);display:flex;align-items:center;justify-content:center;gap:6px;white-space:nowrap;padding:5px 10px;min-height:32px;color:#effff8;background:#092b36ec;border:1px solid #76dfb480;border-radius:7px;font-size:clamp(11px,1.1vw,13px);font-weight:650;line-height:1.1;box-shadow:0 5px 14px #031c2655,inset 0 0 10px #55e3af0a;transition:background .18s,color .18s,border-color .18s,box-shadow .18s}
+.geo-label-indicator{width:5px;height:5px;background:#9fedc6;border-radius:50%;box-shadow:0 0 6px #9fedc6;flex:none}
+.geo-label.custom{border-color:#ffc98e9a;color:#fff0d9}
+.geo-label.custom .geo-label-indicator{background:#ffc98e;box-shadow:0 0 6px #ffc98e}
+.geo-label:hover,.geo-label:focus-visible{z-index:5;background:#a9f3d4;color:#092c31;border-color:#d3ffe7;box-shadow:0 0 16px #83eac78c}
+.geo-label.custom:hover,.geo-label.custom:focus-visible{background:#ffc98e;color:#3c2918;border-color:#ffe0b6}
+.geo-label:hover .geo-label-indicator,.geo-label:focus-visible .geo-label-indicator{background:currentColor;box-shadow:none}
+.geo-foot{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:8px 19px;padding:11px 4px 15px;border-top:1px solid #8bdac129;color:#b6d9d3;font-size:11px;line-height:1.3}
+.geo-foot span{display:flex;align-items:center;gap:6px}
+.geo-foot i{width:6px;height:6px;background:#a2f2cd;border-radius:50%;box-shadow:0 0 7px #a2f2cd}
+.geo-foot .geo-custom-legend i{background:#ffc98e;box-shadow:0 0 7px #ffc98e}
+.geo-sweep{animation:geo-scan 8s linear infinite}
+@keyframes geo-pulse{0%,100%{transform:scale(.82);opacity:.55}50%{transform:scale(1.35);opacity:1}}
+@keyframes geo-scan{0%{transform:translateY(-30px);opacity:0}12%{opacity:1}82%{opacity:1}100%{transform:translateY(560px);opacity:0}}
+@media(max-width:820px){#destinations .island-layout{grid-template-columns:1fr;gap:16px}#destinations .island-visual{padding:12px 12px 0}.geo-map{max-width:600px}.geo-label{font-size:13px}}
+@media(max-width:540px){#destinations .island-visual{padding:7px 3px 0}.geo-label{font-size:10px;min-height:25px;padding:4px 6px;gap:4px;border-radius:5px}.geo-label-indicator{width:4px;height:4px}.geo-foot{font-size:10px;gap:7px 10px;padding:10px 4px 12px}}
+@media(prefers-reduced-motion:reduce){.geo-sweep,.geo-halo{animation:none}.geo-sweep{display:none}}
+
+/* Almora refined typography and premium editorial system — self-hosted OFL fonts. */
+@font-face{font-family:Manrope;src:url('fonts/manrope-variable.ttf') format('truetype');font-weight:200 800;font-style:normal;font-display:swap}
+@font-face{font-family:'DM Sans';src:url('fonts/dm-sans-variable.ttf') format('truetype');font-weight:100 1000;font-style:normal;font-display:swap}
+:root{--sans:'DM Sans',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;--display:Manrope,'DM Sans',sans-serif;--serif:var(--display);--ink:#18332e;--muted:#5a6c68;--paper:#f8faf8;--green:#087a60;--orange:#efa56e;--shadow:0 12px 40px #183c3021}
+body{font-family:var(--sans);font-size:16px;font-weight:400}
+h1,h2,h3,h4,.tile-title,.experience-title{font-family:var(--display);font-style:normal}
+h1,h2{font-weight:720;letter-spacing:-.046em;line-height:1.13}
+h3,h4{font-weight:700;letter-spacing:-.025em}
+.eyebrow{letter-spacing:.14em;font-size:11px;font-weight:750;margin-bottom:12px}
+.accent{font-style:normal;font-weight:inherit;color:#087a60}
+.dark-section .accent,.planner .accent,.cta-glass .accent{color:#f5bf91}
+.section-heading h2,.split-copy h2{font-size:clamp(31px,3.35vw,46px);letter-spacing:-.047em}
+.section-heading p,.split-copy p{font-size:15px;line-height:1.7}
+.site-header{background:#fcfdfbf5;backdrop-filter:blur(18px);border-bottom:1px solid #dce9e2;box-shadow:0 3px 18px #092c1610}
+.site-header .brand-word b{color:#183f34;font-family:var(--display);letter-spacing:-.025em;font-weight:800}
+.site-header .brand-word small{color:#4f675e;letter-spacing:.20em;font-weight:750}
+.iconmark{background:linear-gradient(145deg,#198e6e,#075840);border-radius:11px;font-family:var(--display);font-style:normal;font-weight:800;box-shadow:none}
+.nav-links{color:#364e46;font-size:13.5px;font-weight:650}
+.nav-links a:hover{color:#087a60}
+.site-header .btn-primary{background:#11684f;color:#fff;box-shadow:none}
+.site-header .btn-primary:hover{background:#0e7a58}
+.menu-toggle{color:#174b39;border-color:#d3e4da;background:#f5faf7}
+.btn{font-weight:700;letter-spacing:-.012em;border-radius:10px}
+.btn-primary{background:#f3b17d;color:#203129;box-shadow:none}
+.btn-primary:hover{background:#f9c398;box-shadow:0 8px 25px #1c282225}
+.btn-outline{border-color:#c8d8cf}
+.hero{min-height:600px;padding:72px 0 43px}
+.hero::before{background:linear-gradient(90deg,#061f26e6 0%,#08282bb0 40%,#0c302d21 85%),linear-gradient(0deg,#0b2424c4 0%,transparent 45%)}
+.hero-inner{min-height:440px}
+.hero-copy{max-width:720px;margin-top:0}
+.hero-copy .eyebrow{display:block;width:max-content;max-width:100%;padding:0;background:none;border:0;color:#d8efdf;letter-spacing:.18em;font-size:11px;margin-bottom:14px}
+.hero h1{font-size:clamp(38px,5.1vw,70px);font-weight:760;letter-spacing:-.055em;line-height:1.07;text-shadow:none}
+.hero-subtitle{display:block;font-size:clamp(25px,3.35vw,46px);font-weight:550;letter-spacing:-.044em;line-height:1.17;color:#f5cea7;margin-top:10px}
+.hero-copy>p{font-size:16px;line-height:1.73;max-width:490px;margin-top:19px}
+.hero-links{margin-top:25px}
+.finder{margin-top:39px;gap:13px;padding:16px;border-radius:17px;background:#143b39bb;border-color:#bce7d34f;backdrop-filter:blur(18px);box-shadow:0 12px 35px #031c2040}
+.finder select{border-radius:9px;font-size:13px}
+.finder label{font-weight:600}
+.confidence{padding:15px 0;background:#153a33;border-bottom:0}
+.proof b{color:#cae8d7;font-family:var(--display);font-weight:800}
+.tour-section{background:#f8faf8}
+.tour-card,.destination-card,.experience,.benefit,.season-info{border-radius:16px}
+.tour-card{box-shadow:0 6px 18px #193c3210;border:1px solid #dde7df}
+.tour-card:hover{box-shadow:0 16px 32px #193c321a}
+.tour-card h3{font-size:21px;font-weight:750;line-height:1.28}
+.tour-card p{font-size:14px}
+.filter-btn{font-size:13px;font-weight:650}
+.tile-title,.experience-title{font-weight:700;font-size:21px;letter-spacing:-.03em;line-height:1.2}
+.season-grid h2{font-size:31px;line-height:1.18}
+.planner h2{font-size:clamp(32px,3.5vw,46px)}
+.cta-glass h2{font-size:clamp(30px,3.6vw,48px)}
+.detail-hero h1{font-size:clamp(35px,4.5vw,57px);line-height:1.12}
+.day-head h2,.related h2{font-size:clamp(29px,3.25vw,39px)}
+.detail-hero p{font-size:16px}
+.modal-head h2{font-size:24px}
+.story-photos img{border-radius:14px}
+
+/* Continually moving welcome strip. The duplicate list is excluded from accessibility. */
+.country-strip{background:#fff;border-bottom:1px solid #e1e9e2;color:#385149;overflow:hidden}
+.country-inner{display:flex;align-items:center;gap:18px;padding:13px 0;min-height:64px}
+.country-heading{flex:none;border-right:1px solid #e0e8e1;padding-right:18px;font-size:13px;line-height:1.25;font-weight:800;letter-spacing:-.016em;color:#1f3f35}
+.country-heading span{display:block;font-size:10.5px;letter-spacing:.01em;font-weight:500;color:#6b7e75;margin-top:3px}
+.country-window{min-width:0;flex:1;overflow:hidden;mask-image:linear-gradient(to right,transparent 0,#000 3%,#000 97%,transparent 100%)}
+.country-track{width:max-content;display:flex;animation:country-scroll 42s linear infinite;will-change:transform}
+.country-track ul{display:flex;align-items:center;list-style:none;margin:0;padding:0;gap:0;flex-shrink:0}
+.country-track li{display:flex;align-items:center;gap:8px;padding:0 18px;white-space:nowrap;font-size:12.5px;font-weight:650}
+.country-track img{display:block;width:24px;height:18px;object-fit:cover;border-radius:3px;box-shadow:0 0 0 1px #193a2710}
+.country-strip.is-paused .country-track,.country-strip:hover .country-track,.country-strip:focus-within .country-track{animation-play-state:paused}
+.ticker-pause{display:grid;place-items:center;flex:none;background:#f3f8f4;border:1px solid #dce8df;width:30px;height:30px;border-radius:8px;color:#3c5d4e;font-size:12px;font-weight:800}
+@keyframes country-scroll{0%{transform:translateX(0)}100%{transform:translateX(-50%)}}
+
+/* Cinematic wildlife feature — original illustrative imagery with subtle scroll movement. */
+.safari-section{background:#f8faf8;padding:58px 0}
+.safari-banner{--safari-shift:0px;position:relative;border-radius:22px;overflow:hidden;min-height:415px;isolation:isolate;background:#122b20;color:#fff;display:flex;align-items:center;box-shadow:0 18px 40px #18372a1c}
+.safari-image{position:absolute;inset:-30px 0;z-index:-3;transform:translateY(var(--safari-shift));will-change:transform}
+.safari-image img{width:100%;height:100%;object-fit:cover;object-position:center 54%}
+.safari-shade{position:absolute;inset:0;z-index:-2;background:linear-gradient(90deg,#142415ed 0%,#12261bd4 29%,#12261b66 53%,#12261b00 77%),linear-gradient(0deg,#12241666,transparent 25%)}
+.safari-copy{width:min(55%,600px);padding:49px 53px}
+.safari-copy .eyebrow{color:#deebce;letter-spacing:.15em}
+.safari-copy h2{font-size:clamp(31px,3.9vw,53px);font-weight:720;line-height:1.1;color:#fff;letter-spacing:-.045em}
+.safari-copy h2 span{color:#f3ca9d}
+.safari-copy>p{color:#e4eadc;font-size:15px;line-height:1.68;margin-top:17px;max-width:435px}
+.safari-meta{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:17px 0 22px}
+.safari-meta span{font-size:11px;font-weight:600;color:#f1f3e6;padding:5px 9px;border-radius:5px;border:1px solid #f1f3e64a;background:#21382a8a}
+.safari-actions{display:flex;flex-wrap:wrap;align-items:center;gap:10px}
+.safari-actions .btn{min-height:44px;font-size:13px;padding:11px 16px}
+.safari-copy .safari-note{font-size:11px;color:#c0cbb9;margin-top:14px}
+
+/* Editable contact area and clearly marked sample review cards. */
+.contact-block{margin-top:56px;border-top:1px solid #dbe6df;padding-top:29px;scroll-margin-top:90px}
+.contact-heading{display:flex;align-items:end;justify-content:space-between;gap:15px;margin-bottom:21px}
+.contact-heading .eyebrow{margin-bottom:8px}
+.contact-heading h3{font-size:clamp(22px,2.8vw,31px);line-height:1.2}
+.contact-status{font-size:11px;color:#6a796c;font-weight:600}
+.contact-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.contact-card{padding:20px 15px;border:1px solid #e0e9e2;border-radius:13px;background:#fff;display:flex;gap:11px;align-items:flex-start;min-width:0}
+.contact-icon{display:grid;place-items:center;width:34px;height:34px;flex:none;border-radius:9px;background:#eaf4ee;color:#187152;font-size:17px;line-height:1}
+.contact-card>div{min-width:0}
+.contact-card h4{font-size:14px;margin:0 0 8px;line-height:1.2}
+.contact-card a,.contact-card>div>span,.contact-card p{display:block;font-size:13px;line-height:1.5;color:#536b61;overflow-wrap:anywhere}
+.contact-card a:hover{color:#087a60;text-decoration:underline}
+.contact-card .placeholder-label{display:block;font-size:10.5px;color:#8b7665;margin-top:7px;line-height:1.3}
+.contact-plan{background:#edf6ef;border-color:#d5e5d9}
+.contact-plan .btn{margin-top:11px;min-height:35px;padding:8px 11px;font-size:11px;white-space:normal;text-align:center}
+.reviews-section{background:#edf4ee;border-top:1px solid #e0e9e1;padding-top:64px;padding-bottom:64px}
+.review-heading{align-items:flex-end}
+.reviews-link{background:white;white-space:normal}
+.reviews-link:disabled{background:#f6faf6;color:#66776a;border-color:#cdddcf;cursor:default;box-shadow:none;transform:none}
+.reviews-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:17px}
+.review-card{padding:23px 22px 21px;display:flex;flex-direction:column;min-width:0;background:#fff;border:1px solid #dfe9e0;box-shadow:0 8px 25px #1c472b09;border-radius:16px}
+.review-card-top{display:flex;align-items:flex-start;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:16px}
+.review-stars{color:#0f8863;letter-spacing:.05em;font-size:17px;white-space:nowrap}
+.review-type{font-size:10px;line-height:1.4;color:#8d7057;background:#fcf3e7;padding:4px 8px;border-radius:5px;font-weight:650}
+.review-card h3{font-size:20px;line-height:1.25;margin-bottom:10px}
+.review-card p{font-size:14px;color:#586e64;line-height:1.68;margin-bottom:23px}
+.review-author{display:flex;align-items:center;gap:10px;margin-top:auto;border-top:1px solid #e6ece7;padding-top:13px;font-size:12px;color:#50675c;font-weight:650}
+.review-avatar{display:grid;place-items:center;border-radius:50%;width:30px;height:30px;background:#e7f2e9;color:#1b7555;font-family:var(--display);font-size:13px;font-weight:800}
+
+/* Local, no-service travel assistant. Launcher sits above the page; dialog is non-modal. */
+.travel-assistant{position:fixed;bottom:21px;right:22px;z-index:60;font-family:var(--sans);color:#243c33}
+.chat-launcher{display:flex;align-items:center;gap:9px;margin-left:auto;padding:12px 16px;background:#12664d;color:#fff;box-shadow:0 8px 27px #103b2c45;border:1px solid #cde5d773;border-radius:40px;font-size:13px;font-weight:750;line-height:1.1;transition:transform .18s,background .18s}
+.chat-launcher:hover{background:#0e7756;transform:translateY(-2px)}
+.chat-icon{position:relative;display:grid;place-items:center;border:1.7px solid currentColor;border-radius:6px;width:21px;height:17px}
+.chat-icon:after{content:"";position:absolute;width:5px;height:5px;border-bottom:1.7px solid currentColor;border-left:1.7px solid currentColor;background:#12664d;transform:rotate(-22deg);bottom:-4px;left:4px}
+.chat-icon span:before{content:"•••";font-size:10px;letter-spacing:1px;position:relative;top:-1px}
+.chat-panel{position:absolute;bottom:61px;right:0;width:min(380px,calc(100vw - 24px));max-height:min(650px,calc(100dvh - 101px));display:flex;flex-direction:column;background:#f8fbf8;box-shadow:0 22px 65px #0c382b46;border:1px solid #d5e5db;border-radius:18px;overflow:hidden}
+.chat-header{display:flex;align-items:center;gap:10px;padding:14px;background:#134f3b;color:#fff;flex:none}
+.chat-brand-icon{display:grid;place-items:center;background:#e6f3e9;color:#13543d;border-radius:10px;width:38px;height:38px;flex:none;font-size:23px;font-weight:800;font-family:var(--display)}
+.chat-header>div:nth-child(2){flex:1;min-width:0}
+.chat-header h2{font-size:15px;color:#fff;font-weight:750;letter-spacing:-.02em;line-height:1.25}
+.chat-header p{color:#cfe9d8;font-size:11px;margin-top:4px}
+.chat-close{font-size:24px;line-height:1;background:transparent;border:1px solid #ffffff38;color:#fff;border-radius:8px;min-width:34px;height:34px}
+.chat-messages{height:315px;min-height:120px;overflow-y:auto;overscroll-behavior:contain;display:flex;flex-direction:column;gap:10px;padding:15px;scrollbar-width:thin}
+.chat-bubble{max-width:96%;padding:10px 12px;line-height:1.48;font-size:13px;white-space:normal;overflow-wrap:anywhere}
+.chat-bubble.bot{align-self:flex-start;background:#fff;border:1px solid #e1e9e2;border-radius:3px 12px 12px 12px}
+.chat-bubble.user{align-self:flex-end;background:#d9f0e3;color:#193d2a;border-radius:12px 3px 12px 12px}
+.chat-bubble p{margin:0}
+.chat-quick{display:flex;flex-wrap:wrap;gap:5px;padding:9px 13px 11px;border-top:1px solid #e2ece4;background:#f4f9f5;flex:none}
+.chat-quick button{padding:6px 9px;font-size:11px;color:#1f624a;border:1px solid #cfe1d4;background:#fff;border-radius:99px;font-weight:650}
+.chat-quick button:hover{background:#dff1e6}
+.chat-form{display:flex;align-items:center;gap:6px;background:white;border-top:1px solid #e0e9e2;padding:9px 12px;flex:none}
+.chat-label{position:absolute;width:1px;height:1px;padding:0;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+.chat-form input{min-width:0;flex:1;border:1px solid #d6e4da;background:#f7faf7;color:#173b28;border-radius:10px;padding:10px 11px;font-size:13px}
+.chat-form button{display:grid;place-items:center;border:0;background:#12654c;color:#fff;font-size:20px;font-weight:700;border-radius:9px;width:40px;height:40px;flex:none}
+.chat-privacy{color:#718378;font-size:9.5px;text-align:center;padding:0 10px 10px;background:white;flex:none}
+.chat-tour-list{display:grid;gap:6px;margin-top:10px}
+.chat-tour-link{display:block;padding:8px 9px;background:#f4f8f4;border:1px solid #d7e8db;border-radius:7px;color:#1d5840}
+.chat-tour-link:hover{background:#e1f1e6}
+.chat-tour-link strong,.chat-tour-link span{display:block}
+.chat-tour-link strong{font-size:12px;line-height:1.3}
+.chat-tour-link span{font-size:10px;color:#627b6e;margin-top:3px}
+.chat-reply-actions{display:flex;flex-direction:column;gap:5px;margin-top:10px}
+.chat-reply-actions a,.chat-reply-actions button{text-align:center;padding:7px 10px;color:#155f45;background:#edf6ef;border:1px solid #cee2d2;border-radius:7px;font:600 11px var(--sans);cursor:pointer}
+.chat-reply-actions a:hover,.chat-reply-actions button:hover{background:#deefe2}
+.top-btn{bottom:80px;right:24px;width:38px;height:38px;border-radius:12px;box-shadow:0 7px 19px #123e3740}
+body:has(.chat-panel:not([hidden])) .top-btn{visibility:hidden}
+@media(max-width:1000px){.contact-grid{grid-template-columns:1fr 1fr}.safari-copy{width:60%;padding:42px 32px}}
+@media(max-width:820px){.nav-links{background:#fcfdfb;color:#243d34;border-bottom-color:#dce9e2}.hero{min-height:0;padding:55px 0 27px}.hero-inner{min-height:0}.hero-copy{max-width:100%;margin:0}.hero h1{font-size:clamp(36px,7vw,58px)}.hero-subtitle{font-size:clamp(24px,4.6vw,39px)}.finder{margin-top:30px;border-radius:15px}.section-heading h2,.split-copy h2{font-size:clamp(31px,4.8vw,39px)}.country-inner{gap:12px}.country-heading{padding-right:11px}.safari-section{padding:37px 0}.safari-banner{min-height:390px}.safari-copy{width:65%;padding:35px 29px}.safari-copy h2{font-size:37px}.reviews-grid{gap:10px}.review-card{padding:16px}.review-card h3{font-size:17px}.review-card p{font-size:13px}.review-heading{align-items:flex-start}.reviews-section{padding:48px 0}.contact-heading{align-items:flex-start;flex-direction:column}}
+@media(max-width:540px){.hero{padding:44px 0 23px}.hero h1{font-size:clamp(34px,8.8vw,45px)}.hero-subtitle{font-size:clamp(23px,6.2vw,30px);margin-top:8px}.hero-copy>p{font-size:15px;line-height:1.62;margin-top:16px}.hero-copy .eyebrow{font-size:10px;letter-spacing:.11em}.hero-links .btn{font-size:12px;padding:11px 14px}.finder{margin-top:24px}.tour-card h3{font-size:21px}.tile-title,.experience-title{font-size:18px}.country-inner{gap:8px;min-height:51px;padding:9px 0}.country-heading{font-size:11px;padding-right:8px}.country-heading span{font-size:9px}.country-track li{font-size:11px;gap:6px;padding:0 12px}.country-track img{width:21px;height:15.75px}.ticker-pause{width:24px;height:24px}.safari-banner{display:flex;flex-direction:column;min-height:0;border-radius:16px}.safari-image{position:relative;inset:auto;transform:none!important;width:100%;height:auto;aspect-ratio:1.65;z-index:0;will-change:auto}.safari-image img{object-position:74% center}.safari-shade{display:none}.safari-copy{width:100%;padding:25px 21px 26px}.safari-copy h2{font-size:32px}.safari-copy>p{font-size:14px}.safari-meta{margin:14px 0 17px}.safari-actions .btn{font-size:12px}.contact-block{margin-top:34px;padding-top:23px}.contact-grid{grid-template-columns:1fr;gap:8px}.contact-card{padding:16px}.reviews-grid{grid-template-columns:1fr;gap:12px}.review-card{padding:19px}.reviews-section{padding:44px 0}.review-card h3{font-size:19px}.review-card p{font-size:14px}.travel-assistant{bottom:13px;right:12px}.chat-launcher{font-size:12px;padding:11px 12px}.chat-panel{bottom:51px;max-height:calc(100dvh - 80px)}.chat-messages{height:285px}.top-btn{bottom:67px;right:14px}}
+@media(prefers-reduced-motion:reduce){.country-track{animation:none!important;will-change:auto}.country-window{overflow-x:auto;mask-image:none}.country-track ul[aria-hidden="true"]{display:none}.ticker-pause{display:none}.safari-image{transform:none!important;will-change:auto}}
+/* Final hero scale and small landscape chat viewport refinements. */
+@media(min-width:821px){.hero h1{font-size:clamp(38px,4.75vw,64px)}.hero-subtitle{font-size:clamp(25px,3.15vw,42px)}}
+.chat-messages{flex:1 1 auto;min-height:0}

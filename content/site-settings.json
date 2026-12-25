@@ -1,0 +1,31 @@
+{
+  "contact": {
+    "phones": [],
+    "email": "",
+    "address": ""
+  },
+  "tripadvisor_url": "",
+  "reviews": [
+    {
+      "sample": true,
+      "title": "A beautifully planned journey",
+      "text": "A wonderful balance of culture, scenic landscapes and time to relax. The itinerary made exploring the island feel effortless.",
+      "author": "Example traveller",
+      "rating": 5
+    },
+    {
+      "sample": true,
+      "title": "An unforgettable wildlife escape",
+      "text": "From the tea hills to the safari experience, every day offered something different. A lovely way to discover Sri Lanka.",
+      "author": "Example traveller",
+      "rating": 5
+    },
+    {
+      "sample": true,
+      "title": "The perfect island introduction",
+      "text": "Ancient sites, beautiful beaches and memorable experiences in one journey. The route was easy to follow and thoughtfully organised.",
+      "author": "Example traveller",
+      "rating": 5
+    }
+  ]
+}
