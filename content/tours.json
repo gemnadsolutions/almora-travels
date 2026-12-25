@@ -1,0 +1,1723 @@
+[
+  {
+    "id": "SL-03-01",
+    "slug": "sl-03-01",
+    "title": "Southern Coast Escape",
+    "days": 3,
+    "nights": 2,
+    "image": "mirissa",
+    "categories": [
+      "Beach",
+      "Culture"
+    ],
+    "styles": [
+      "Relaxed",
+      "Family"
+    ],
+    "description": "A short coastal journey through Bentota, Galle and Mirissa, with golden beaches, heritage streets and sunset views.",
+    "route": "Colombo - Bentota - Galle - Unawatuna - Mirissa - Weligama - Colombo",
+    "review": false,
+    "reviewNote": "",
+    "highlights": [
+      "Beautiful beaches",
+      "Galle Dutch Fort",
+      "Madu River boat safari",
+      "Turtle conservation",
+      "Coconut Tree Hill",
+      "Traditional fishing culture",
+      "Scenic coastal road journey"
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "title": "Colombo - Bentota - Galle",
+        "activities": [
+          "Pickup from Colombo or airport.",
+          "scenic coastal drive along the beautiful southern coastline.",
+          "visit Bentota Beach.",
+          "enjoy a Madu River boat safari (optional).",
+          "visit a sea turtle conservation project.",
+          "explore historic Galle Fort.",
+          "enjoy sunset at Galle."
+        ],
+        "overnight": "Galle / Unawatuna"
+      },
+      {
+        "day": 2,
+        "title": "Galle - Unawatuna - Mirissa",
+        "activities": [
+          "Breakfast at the hotel.",
+          "visit Unawatuna Beach.",
+          "explore the famous Coconut Tree Hill in Mirissa.",
+          "visit Mirissa Beach.",
+          "optional whale watching (seasonal).",
+          "enjoy beautiful coastal views and beach relaxation."
+        ],
+        "overnight": "Mirissa"
+      },
+      {
+        "day": 3,
+        "title": "Mirissa - Weligama - Colombo",
+        "activities": [
+          "Breakfast at the hotel.",
+          "visit Weligama Beach.",
+          "see traditional stilt fishermen (subject to availability).",
+          "enjoy the scenic coastal drive.",
+          "return to Colombo.",
+          "Colombo city sightseeing (if time permits).",
+          "drop-off at Colombo or airport."
+        ],
+        "overnight": null
+      }
+    ]
+  },
+  {
+    "id": "SL-03-02",
+    "slug": "sl-03-02",
+    "title": "Kandy & Colombo Cultural Journey",
+    "days": 3,
+    "nights": 2,
+    "image": "kandy",
+    "categories": [
+      "Culture",
+      "City"
+    ],
+    "styles": [
+      "Culture",
+      "Family"
+    ],
+    "description": "Explore Kandy’s sacred heritage, botanical gardens and the vibrant highlights of Colombo.",
+    "route": "Colombo - Pinnawala - Kandy - Colombo",
+    "review": false,
+    "reviewNote": "",
+    "highlights": [
+      "Temple of the Tooth Relic",
+      "Kandy Lake",
+      "Royal Botanical Gardens",
+      "Pinnawala (optional)",
+      "Sri Lankan cultural dance",
+      "Gangaramaya Temple",
+      "Independence Square",
+      "Galle Face Green",
+      "Colombo city shopping"
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "title": "Colombo - Pinnawala - Kandy",
+        "activities": [
+          "Pickup from Colombo or airport.",
+          "travel towards Kandy through beautiful countryside.",
+          "visit Pinnawala Elephant Orphanage (optional).",
+          "visit a spice garden.",
+          "explore the Temple of the Sacred Tooth Relic.",
+          "enjoy a walk around Kandy Lake."
+        ],
+        "overnight": "Kandy"
+      },
+      {
+        "day": 2,
+        "title": "Kandy sightseeing",
+        "activities": [
+          "Breakfast at the hotel.",
+          "visit Royal Botanical Gardens, Peradeniya.",
+          "explore Kandy city.",
+          "visit a traditional gem museum.",
+          "enjoy a Sri Lankan cultural dance show (optional).",
+          "enjoy beautiful hill-country scenery."
+        ],
+        "overnight": "Kandy"
+      },
+      {
+        "day": 3,
+        "title": "Kandy - Colombo City Tour",
+        "activities": [
+          "Breakfast at the hotel.",
+          "depart for Colombo.",
+          "visit Gangaramaya Temple.",
+          "explore Independence Square.",
+          "visit Galle Face Green.",
+          "enjoy shopping at Colombo's popular shopping areas.",
+          "drop-off at Colombo or airport."
+        ],
+        "overnight": null
+      }
+    ]
+  },
+  {
+    "id": "SL-04-01",
+    "slug": "sl-04-01",
+    "title": "Southern Coast & Tangalle Extension",
+    "days": 4,
+    "nights": 3,
+    "image": "galle",
+    "categories": [
+      "Beach",
+      "Culture"
+    ],
+    "styles": [
+      "Relaxed",
+      "Family"
+    ],
+    "description": "Discover southern coastal favourites with an additional day of beach relaxation in Tangalle.",
+    "route": "Colombo - Bentota - Galle - Unawatuna - Mirissa - Weligama - Colombo - Tangalle (connection unconfirmed) - Colombo",
+    "review": true,
+    "reviewNote": "Review before publishing: Day 03 in the original 3-day itinerary ends with a Colombo / airport drop-off, while the supplied Day 04 begins in Tangalle. The Day 03 overnight stay and transfer to Tangalle have not been supplied. Both days are retained as provided; confirm and revise the connection.",
+    "highlights": [
+      "Beautiful beaches",
+      "Galle Dutch Fort",
+      "Madu River boat safari",
+      "Turtle conservation",
+      "Coconut Tree Hill",
+      "Traditional fishing culture",
+      "Scenic coastal road journey",
+      "Tangalle beach relaxation",
+      "Scenic coastal viewpoint"
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "title": "Colombo - Bentota - Galle",
+        "activities": [
+          "Pickup from Colombo or airport.",
+          "scenic coastal drive along the beautiful southern coastline.",
+          "visit Bentota Beach.",
+          "enjoy a Madu River boat safari (optional).",
+          "visit a sea turtle conservation project.",
+          "explore historic Galle Fort.",
+          "enjoy sunset at Galle."
+        ],
+        "overnight": "Galle / Unawatuna"
+      },
+      {
+        "day": 2,
+        "title": "Galle - Unawatuna - Mirissa",
+        "activities": [
+          "Breakfast at the hotel.",
+          "visit Unawatuna Beach.",
+          "explore the famous Coconut Tree Hill in Mirissa.",
+          "visit Mirissa Beach.",
+          "optional whale watching (seasonal).",
+          "enjoy beautiful coastal views and beach relaxation."
+        ],
+        "overnight": "Mirissa"
+      },
+      {
+        "day": 3,
+        "title": "Mirissa - Weligama - Colombo",
+        "activities": [
+          "Breakfast at the hotel.",
+          "visit Weligama Beach.",
+          "see traditional stilt fishermen (subject to availability).",
+          "enjoy the scenic coastal drive.",
+          "return to Colombo.",
+          "Colombo city sightseeing (if time permits).",
+          "drop-off at Colombo or airport."
+        ],
+        "overnight": "To be confirmed for the extended itinerary"
+      },
+      {
+        "day": 4,
+        "title": "Tangalle - Colombo / Airport",
+        "activities": [
+          "Breakfast at the hotel.",
+          "enjoy the beach and morning relaxation.",
+          "visit a scenic coastal viewpoint.",
+          "begin the journey back to Colombo.",
+          "Colombo city sightseeing (time permitting).",
+          "airport drop-off or hotel drop-off."
+        ],
+        "overnight": null
+      }
+    ]
+  },
+  {
+    "id": "SL-04-02",
+    "slug": "sl-04-02",
+    "title": "Kandy & Colombo with Tangalle Extension",
+    "days": 4,
+    "nights": 3,
+    "image": "mirissa",
+    "categories": [
+      "Culture",
+      "Beach",
+      "City"
+    ],
+    "styles": [
+      "Culture",
+      "Relaxed"
+    ],
+    "description": "Combine Kandy’s cultural landmarks and Colombo with the supplied Tangalle extension.",
+    "route": "Colombo - Pinnawala - Kandy - Colombo - Tangalle (connection unconfirmed) - Colombo",
+    "review": true,
+    "reviewNote": "Review before publishing: Day 03 in the original 3-day itinerary ends with a Colombo / airport drop-off, while the supplied Day 04 begins in Tangalle. The Day 03 overnight stay and transfer to Tangalle have not been supplied. Both days are retained as provided; confirm and revise the connection.",
+    "highlights": [
+      "Temple of the Tooth Relic",
+      "Kandy Lake",
+      "Royal Botanical Gardens",
+      "Pinnawala (optional)",
+      "Sri Lankan cultural dance",
+      "Gangaramaya Temple",
+      "Independence Square",
+      "Galle Face Green",
+      "Colombo city shopping",
+      "Tangalle beach relaxation",
+      "Scenic coastal viewpoint"
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "title": "Colombo - Pinnawala - Kandy",
+        "activities": [
+          "Pickup from Colombo or airport.",
+          "travel towards Kandy through beautiful countryside.",
+          "visit Pinnawala Elephant Orphanage (optional).",
+          "visit a spice garden.",
+          "explore the Temple of the Sacred Tooth Relic.",
+          "enjoy a walk around Kandy Lake."
+        ],
+        "overnight": "Kandy"
+      },
+      {
+        "day": 2,
+        "title": "Kandy sightseeing",
+        "activities": [
+          "Breakfast at the hotel.",
+          "visit Royal Botanical Gardens, Peradeniya.",
+          "explore Kandy city.",
+          "visit a traditional gem museum.",
+          "enjoy a Sri Lankan cultural dance show (optional).",
+          "enjoy beautiful hill-country scenery."
+        ],
+        "overnight": "Kandy"
+      },
+      {
+        "day": 3,
+        "title": "Kandy - Colombo City Tour",
+        "activities": [
+          "Breakfast at the hotel.",
+          "depart for Colombo.",
+          "visit Gangaramaya Temple.",
+          "explore Independence Square.",
+          "visit Galle Face Green.",
+          "enjoy shopping at Colombo's popular shopping areas.",
+          "drop-off at Colombo or airport."
+        ],
+        "overnight": "To be confirmed for the extended itinerary"
+      },
+      {
+        "day": 4,
+        "title": "Tangalle - Colombo / Airport",
+        "activities": [
+          "Breakfast at the hotel.",
+          "enjoy the beach and morning relaxation.",
+          "visit a scenic coastal viewpoint.",
+          "begin the journey back to Colombo.",
+          "Colombo city sightseeing (time permitting).",
+          "airport drop-off or hotel drop-off."
+        ],
+        "overnight": null
+      }
+    ]
+  },
+  {
+    "id": "SL-04-03",
+    "slug": "sl-04-03",
+    "title": "Negombo, Kandy & Colombo Discovery",
+    "days": 4,
+    "nights": 3,
+    "image": "negombo",
+    "categories": [
+      "Culture",
+      "City",
+      "Beach"
+    ],
+    "styles": [
+      "Culture",
+      "Family"
+    ],
+    "description": "A four-day journey from Negombo’s coastal life to historic Kandy and the city of Colombo.",
+    "route": "Negombo - Pinnawala - Kandy - Colombo",
+    "review": false,
+    "reviewNote": "",
+    "highlights": [
+      "Negombo Beach",
+      "Negombo Lagoon",
+      "Dutch Canal",
+      "Pinnawala Elephant Orphanage",
+      "Temple of the Sacred Tooth Relic",
+      "Kandy Lake",
+      "Royal Botanical Gardens",
+      "Sri Lankan cultural dance",
+      "Gangaramaya Temple",
+      "Galle Face Green",
+      "Colombo city sightseeing"
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "title": "Arrival - Negombo City Tour",
+        "activities": [
+          "Airport pickup by our representative.",
+          "transfer to Negombo.",
+          "visit Negombo Beach.",
+          "explore the famous Negombo Fish Market (subject to operating hours).",
+          "visit St. Mary's Church.",
+          "explore the Dutch Canal.",
+          "enjoy a relaxing boat ride in Negombo Lagoon (optional).",
+          "enjoy a beautiful sunset at the beach."
+        ],
+        "overnight": "Negombo"
+      },
+      {
+        "day": 2,
+        "title": "Negombo - Pinnawala - Kandy",
+        "activities": [
+          "Breakfast at the hotel.",
+          "depart for Kandy.",
+          "visit Pinnawala Elephant Orphanage (optional).",
+          "visit a Sri Lankan spice garden.",
+          "explore the Temple of the Sacred Tooth Relic.",
+          "enjoy a walk around Kandy Lake.",
+          "visit a Kandy viewpoint."
+        ],
+        "overnight": "Kandy"
+      },
+      {
+        "day": 3,
+        "title": "Kandy City Tour - Colombo",
+        "activities": [
+          "Breakfast at the hotel.",
+          "visit Royal Botanical Gardens, Peradeniya.",
+          "explore Kandy city.",
+          "visit a traditional gem museum.",
+          "enjoy a Sri Lankan cultural dance show (optional).",
+          "travel to Colombo.",
+          "visit Gangaramaya Temple.",
+          "enjoy the evening at Galle Face Green."
+        ],
+        "overnight": "Colombo"
+      },
+      {
+        "day": 4,
+        "title": "Colombo City Tour - Departure",
+        "activities": [
+          "Breakfast at the hotel.",
+          "visit Independence Square.",
+          "explore Colombo Fort.",
+          "visit Pettah Market.",
+          "enjoy shopping at Colombo's popular shopping centres.",
+          "optional visit to Colombo Lotus Tower.",
+          "transfer to Bandaranaike International Airport for departure."
+        ],
+        "overnight": null
+      }
+    ]
+  },
+  {
+    "id": "SL-05-01",
+    "slug": "sl-05-01",
+    "title": "Heritage & Cultural Triangle Discovery",
+    "days": 5,
+    "nights": 4,
+    "image": "sigiriya",
+    "categories": [
+      "Culture",
+      "City"
+    ],
+    "styles": [
+      "Culture",
+      "Family"
+    ],
+    "description": "From Negombo to the Cultural Triangle, discover ancient wonders, village experiences and Kandy.",
+    "route": "Negombo - Dambulla - Sigiriya - Kandy - Colombo",
+    "review": false,
+    "reviewNote": "",
+    "highlights": [
+      "Negombo Beach & Lagoon",
+      "Dutch Canal",
+      "Dambulla Cave Temple",
+      "Sigiriya Lion Rock Fortress",
+      "Sri Lankan village experience",
+      "Pidurangala Rock",
+      "Temple of the Sacred Tooth Relic",
+      "Kandy Lake",
+      "Royal Botanical Gardens",
+      "Kandyan cultural dance",
+      "Gangaramaya Temple",
+      "Colombo city sightseeing",
+      "Galle Face Green"
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "title": "Arrival - Negombo City Tour",
+        "activities": [
+          "Airport pickup by our representative.",
+          "transfer to Negombo.",
+          "visit Negombo Beach.",
+          "explore the famous Negombo Fish Market (subject to operating hours).",
+          "visit St. Mary's Church.",
+          "explore the historic Dutch Canal.",
+          "enjoy an optional boat ride in Negombo Lagoon.",
+          "relax and enjoy the sunset at the beach."
+        ],
+        "overnight": "Negombo"
+      },
+      {
+        "day": 2,
+        "title": "Negombo - Dambulla - Sigiriya",
+        "activities": [
+          "Breakfast at the hotel.",
+          "depart for Sigiriya.",
+          "visit Dambulla Cave Temple, a UNESCO World Heritage Site.",
+          "explore Sri Lankan village life.",
+          "enjoy a traditional Sri Lankan village lunch.",
+          "optional village catamaran ride.",
+          "visit Sigiriya Rock Fortress (optional climb).",
+          "enjoy the beautiful countryside scenery."
+        ],
+        "overnight": "Sigiriya / Habarana"
+      },
+      {
+        "day": 3,
+        "title": "Sigiriya - Kandy",
+        "activities": [
+          "Breakfast at the hotel.",
+          "visit Pidurangala Rock (optional early morning hike).",
+          "depart for Kandy.",
+          "visit a Sri Lankan spice garden.",
+          "explore the Temple of the Sacred Tooth Relic.",
+          "enjoy a walk around Kandy Lake.",
+          "visit a Kandy viewpoint.",
+          "enjoy a traditional Kandyan cultural dance show (optional)."
+        ],
+        "overnight": "Kandy"
+      },
+      {
+        "day": 4,
+        "title": "Kandy - Colombo City Tour",
+        "activities": [
+          "Breakfast at the hotel.",
+          "visit Royal Botanical Gardens, Peradeniya.",
+          "explore Kandy city.",
+          "visit a traditional gem museum.",
+          "travel to Colombo.",
+          "visit Gangaramaya Temple.",
+          "explore Independence Square.",
+          "enjoy the evening at Galle Face Green."
+        ],
+        "overnight": "Colombo"
+      },
+      {
+        "day": 5,
+        "title": "Colombo City Tour - Departure",
+        "activities": [
+          "Breakfast at the hotel.",
+          "visit Colombo Fort.",
+          "explore Pettah Market.",
+          "visit the Lotus Tower (optional).",
+          "enjoy shopping at Colombo's popular shopping centres.",
+          "transfer to Bandaranaike International Airport for departure."
+        ],
+        "overnight": null
+      }
+    ]
+  },
+  {
+    "id": "SL-05-02",
+    "slug": "sl-05-02",
+    "title": "Hill Country, Wildlife & Beach Escape",
+    "days": 5,
+    "nights": 4,
+    "image": "ella",
+    "categories": [
+      "Hill Country",
+      "Wildlife",
+      "Beach",
+      "Culture"
+    ],
+    "styles": [
+      "Adventure",
+      "Nature"
+    ],
+    "description": "Experience scenic mountain rail journeys, Ella’s landscapes, Yala wildlife and the southern beaches.",
+    "route": "Kandy - Ella - Yala - Mirissa - Galle - Colombo / Airport",
+    "review": false,
+    "reviewNote": "",
+    "highlights": [
+      "Temple of the Sacred Tooth Relic",
+      "Kandy Lake",
+      "Scenic Kandy-Ella train journey",
+      "Tea plantations and mountain views",
+      "Little Adam's Peak",
+      "Nine Arch Bridge",
+      "Ravana Falls",
+      "Yala National Park wildlife safari",
+      "Weligama Beach",
+      "Mirissa Beach",
+      "Coconut Tree Hill",
+      "Galle Dutch Fort"
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "title": "Arrival - Kandy City Tour",
+        "activities": [
+          "Airport pickup by our representative.",
+          "transfer to Kandy through beautiful countryside.",
+          "visit a Sri Lankan spice garden.",
+          "explore the Temple of the Sacred Tooth Relic.",
+          "enjoy a walk around Kandy Lake.",
+          "visit a Kandy viewpoint.",
+          "experience a traditional Kandyan cultural dance show (optional)."
+        ],
+        "overnight": "Kandy"
+      },
+      {
+        "day": 2,
+        "title": "Kandy - Ella Scenic Journey",
+        "activities": [
+          "Breakfast at the hotel.",
+          "visit Royal Botanical Gardens, Peradeniya (if time permits).",
+          "travel towards Ella through the beautiful hill country.",
+          "enjoy the famous scenic train journey from Kandy to Ella (subject to train availability).",
+          "experience breathtaking mountain, waterfall and tea plantation views.",
+          "arrive in Ella.",
+          "relax and enjoy the mountain atmosphere."
+        ],
+        "overnight": "Ella"
+      },
+      {
+        "day": 3,
+        "title": "Ella - Yala National Park",
+        "activities": [
+          "Early morning visit to Little Adam's Peak.",
+          "explore the famous Nine Arch Bridge.",
+          "visit Ravana Falls.",
+          "enjoy beautiful views of tea plantations.",
+          "depart for Yala.",
+          "enjoy an afternoon wildlife safari at Yala National Park (optional)."
+        ],
+        "overnight": "Yala / Tissamaharama"
+      },
+      {
+        "day": 4,
+        "title": "Yala - Mirissa Beach",
+        "activities": [
+          "Early morning wildlife safari at Yala National Park (optional).",
+          "breakfast at the hotel.",
+          "travel along the beautiful southern coastal road.",
+          "visit Weligama Beach.",
+          "see traditional stilt fishermen (subject to availability).",
+          "explore Mirissa Beach.",
+          "visit Coconut Tree Hill.",
+          "enjoy a beautiful beach sunset."
+        ],
+        "overnight": "Mirissa"
+      },
+      {
+        "day": 5,
+        "title": "Mirissa - Colombo / Airport",
+        "activities": [
+          "Breakfast at the hotel.",
+          "enjoy a relaxing morning at Mirissa Beach.",
+          "optional whale watching (seasonal).",
+          "visit Galle Dutch Fort (depending on flight timing).",
+          "enjoy the scenic coastal drive.",
+          "transfer to Colombo or Bandaranaike International Airport."
+        ],
+        "overnight": null
+      }
+    ]
+  },
+  {
+    "id": "SL-06-01",
+    "slug": "sl-06-01",
+    "title": "Sri Lanka Heritage, Hills & Coast",
+    "days": 6,
+    "nights": 5,
+    "image": "leopard",
+    "categories": [
+      "Culture",
+      "Hill Country",
+      "Wildlife",
+      "Beach"
+    ],
+    "styles": [
+      "Adventure",
+      "Nature"
+    ],
+    "description": "A diverse six-day escape through iconic heritage, scenic hills, safari country and Mirissa.",
+    "route": "Dambulla - Sigiriya - Kandy - Ella - Yala - Mirissa - Galle - Colombo / Airport",
+    "review": false,
+    "reviewNote": "",
+    "highlights": [
+      "Sigiriya Lion Rock Fortress",
+      "Dambulla Cave Temple",
+      "Pidurangala Rock",
+      "Temple of the Sacred Tooth Relic",
+      "Kandy Lake",
+      "Royal Botanical Gardens",
+      "Scenic Kandy-Ella train journey",
+      "Little Adam's Peak",
+      "Nine Arch Bridge",
+      "Ravana Falls",
+      "Yala National Park safari",
+      "Weligama Beach",
+      "Mirissa Beach",
+      "Coconut Tree Hill",
+      "Galle Dutch Fort"
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "title": "Airport - Dambulla - Sigiriya",
+        "activities": [
+          "Airport pickup by our representative.",
+          "transfer towards Sigiriya.",
+          "visit Dambulla Cave Temple (UNESCO World Heritage Site).",
+          "enjoy a traditional Sri Lankan village experience.",
+          "optional village catamaran ride.",
+          "visit Sigiriya Rock Fortress (optional climb).",
+          "enjoy beautiful countryside scenery."
+        ],
+        "overnight": "Sigiriya / Habarana"
+      },
+      {
+        "day": 2,
+        "title": "Sigiriya - Kandy",
+        "activities": [
+          "Early morning visit to Pidurangala Rock (optional).",
+          "breakfast at the hotel.",
+          "depart for Kandy.",
+          "visit a Sri Lankan spice garden.",
+          "explore the Temple of the Sacred Tooth Relic.",
+          "enjoy a walk around Kandy Lake.",
+          "visit a Kandy viewpoint.",
+          "enjoy a traditional Kandyan cultural dance show (optional)."
+        ],
+        "overnight": "Kandy"
+      },
+      {
+        "day": 3,
+        "title": "Kandy - Ella Scenic Train Journey",
+        "activities": [
+          "Breakfast at the hotel.",
+          "visit Royal Botanical Gardens, Peradeniya (if time permits).",
+          "travel towards Ella through the beautiful hill country.",
+          "enjoy the famous scenic train journey from Kandy to Ella (subject to availability).",
+          "experience breathtaking views of tea plantations, mountains and waterfalls.",
+          "arrive in Ella.",
+          "relax and enjoy the mountain atmosphere."
+        ],
+        "overnight": "Ella"
+      },
+      {
+        "day": 4,
+        "title": "Ella - Yala National Park",
+        "activities": [
+          "Early morning visit to Little Adam's Peak.",
+          "explore the famous Nine Arch Bridge.",
+          "visit Ravana Falls.",
+          "enjoy beautiful tea plantation scenery.",
+          "depart for Yala.",
+          "enjoy an afternoon wildlife safari at Yala National Park.",
+          "look out for elephants, crocodiles, deer and leopards."
+        ],
+        "overnight": "Yala / Tissamaharama"
+      },
+      {
+        "day": 5,
+        "title": "Yala - Mirissa",
+        "activities": [
+          "Optional early morning wildlife safari at Yala National Park.",
+          "breakfast at the hotel.",
+          "travel along the beautiful southern coastal road.",
+          "visit Weligama Beach.",
+          "see traditional stilt fishermen (subject to availability).",
+          "explore Mirissa Beach.",
+          "visit the famous Coconut Tree Hill.",
+          "enjoy a beautiful beach sunset."
+        ],
+        "overnight": "Mirissa"
+      },
+      {
+        "day": 6,
+        "title": "Mirissa - Galle - Airport / Colombo",
+        "activities": [
+          "Breakfast at the hotel.",
+          "enjoy a relaxing morning at Mirissa Beach.",
+          "optional whale watching (seasonal).",
+          "visit the historic Galle Dutch Fort.",
+          "enjoy the beautiful southern coastal drive.",
+          "transfer to Colombo or Bandaranaike International Airport."
+        ],
+        "overnight": null
+      }
+    ]
+  },
+  {
+    "id": "SL-06-02",
+    "slug": "sl-06-02",
+    "title": "Negombo to Southern Coast Adventure",
+    "days": 6,
+    "nights": 5,
+    "image": "elephants",
+    "categories": [
+      "Culture",
+      "Hill Country",
+      "Wildlife",
+      "Beach"
+    ],
+    "styles": [
+      "Adventure",
+      "Nature"
+    ],
+    "description": "Discover Negombo, Sigiriya, Ella and Yala before unwinding along the southern coastline.",
+    "route": "Negombo - Dambulla - Sigiriya - Ella - Yala - Mirissa - Galle - Colombo / Airport",
+    "review": false,
+    "reviewNote": "",
+    "highlights": [
+      "Negombo Beach & Lagoon",
+      "Negombo Dutch Canal",
+      "Dambulla Cave Temple",
+      "Sigiriya Lion Rock Fortress",
+      "Sri Lankan village experience",
+      "Pidurangala Rock",
+      "Ella mountain scenery",
+      "Nine Arch Bridge",
+      "Little Adam's Peak",
+      "Ravana Falls",
+      "Yala National Park wildlife safari",
+      "Weligama Beach",
+      "Mirissa Beach",
+      "Coconut Tree Hill",
+      "Galle Dutch Fort"
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "title": "Airport - Negombo",
+        "activities": [
+          "Airport pickup by our representative.",
+          "transfer to Negombo.",
+          "visit Negombo Beach.",
+          "explore the famous Negombo Fish Market (subject to operating hours).",
+          "visit St. Mary's Church.",
+          "explore the historic Dutch Canal.",
+          "enjoy an optional boat ride in Negombo Lagoon.",
+          "relax and enjoy the beautiful sunset."
+        ],
+        "overnight": "Negombo"
+      },
+      {
+        "day": 2,
+        "title": "Negombo - Dambulla - Sigiriya",
+        "activities": [
+          "Breakfast at the hotel.",
+          "depart for Sigiriya.",
+          "visit Dambulla Cave Temple (UNESCO World Heritage Site).",
+          "experience traditional Sri Lankan village life.",
+          "enjoy a traditional Sri Lankan village lunch.",
+          "optional village catamaran ride.",
+          "visit the famous Sigiriya Rock Fortress (optional climb).",
+          "enjoy beautiful countryside scenery."
+        ],
+        "overnight": "Sigiriya / Habarana"
+      },
+      {
+        "day": 3,
+        "title": "Sigiriya - Ella",
+        "activities": [
+          "Early morning visit to Pidurangala Rock (optional).",
+          "breakfast at the hotel.",
+          "depart for Ella through beautiful Sri Lankan countryside.",
+          "enjoy scenic views of mountains, waterfalls and tea plantations.",
+          "visit Ravana Falls (depending on route and timing).",
+          "explore Ella town."
+        ],
+        "overnight": "Ella"
+      },
+      {
+        "day": 4,
+        "title": "Ella - Yala National Park",
+        "activities": [
+          "Breakfast at the hotel.",
+          "visit the famous Nine Arch Bridge.",
+          "explore Little Adam's Peak (optional hike).",
+          "enjoy breathtaking mountain views.",
+          "visit beautiful tea plantations.",
+          "depart for Yala.",
+          "enjoy an afternoon wildlife safari at Yala National Park.",
+          "look out for elephants, crocodiles, deer and leopards."
+        ],
+        "overnight": "Yala / Tissamaharama"
+      },
+      {
+        "day": 5,
+        "title": "Yala - Mirissa",
+        "activities": [
+          "Optional early morning wildlife safari at Yala National Park.",
+          "breakfast at the hotel.",
+          "travel along the beautiful southern coastal road.",
+          "visit Weligama Beach.",
+          "see traditional stilt fishermen (subject to availability).",
+          "explore Mirissa Beach.",
+          "visit the famous Coconut Tree Hill.",
+          "enjoy a relaxing beach evening and sunset."
+        ],
+        "overnight": "Mirissa"
+      },
+      {
+        "day": 6,
+        "title": "Mirissa - Galle - Airport / Colombo",
+        "activities": [
+          "Breakfast at the hotel.",
+          "enjoy a relaxing morning at Mirissa Beach.",
+          "optional whale watching (seasonal).",
+          "visit the historic Galle Dutch Fort.",
+          "enjoy the scenic southern coastal road.",
+          "transfer to Colombo or Bandaranaike International Airport."
+        ],
+        "overnight": null
+      }
+    ]
+  },
+  {
+    "id": "SL-07-01",
+    "slug": "sl-07-01",
+    "title": "Sri Lanka Highlights in Seven Days",
+    "days": 7,
+    "nights": 6,
+    "image": "tea",
+    "categories": [
+      "Culture",
+      "Hill Country",
+      "Wildlife",
+      "Beach"
+    ],
+    "styles": [
+      "Nature",
+      "Adventure",
+      "Family"
+    ],
+    "description": "A memorable week through ancient temples, tea country, spectacular rail scenery, wildlife and coast.",
+    "route": "Negombo - Dambulla - Sigiriya - Kandy - Nuwara Eliya - Ella - Yala - Mirissa - Galle - Colombo / Airport",
+    "review": false,
+    "reviewNote": "",
+    "highlights": [
+      "Negombo Beach & Lagoon",
+      "Dambulla Cave Temple",
+      "Sigiriya Lion Rock Fortress",
+      "Pidurangala Rock",
+      "Temple of the Sacred Tooth Relic",
+      "Kandy Lake",
+      "Royal Botanical Gardens",
+      "Nuwara Eliya tea plantations",
+      "Ceylon tea factory experience",
+      "Ramboda Falls",
+      "Gregory Lake",
+      "Scenic Nanu Oya-Ella train journey",
+      "Nine Arch Bridge",
+      "Little Adam's Peak",
+      "Ravana Falls",
+      "Yala National Park wildlife safari",
+      "Mirissa Beach",
+      "Coconut Tree Hill",
+      "Galle Dutch Fort"
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "title": "Arrival - Negombo",
+        "activities": [
+          "Airport pickup by our representative.",
+          "transfer to Negombo.",
+          "visit Negombo Beach.",
+          "explore the famous Negombo Fish Market (subject to operating hours).",
+          "visit St. Mary's Church.",
+          "explore the historic Dutch Canal.",
+          "optional boat ride in Negombo Lagoon.",
+          "enjoy a beautiful sunset at the beach."
+        ],
+        "overnight": "Negombo"
+      },
+      {
+        "day": 2,
+        "title": "Negombo - Dambulla - Sigiriya",
+        "activities": [
+          "Breakfast at the hotel.",
+          "depart for Sigiriya.",
+          "visit Dambulla Cave Temple (UNESCO World Heritage Site).",
+          "experience a traditional Sri Lankan village tour.",
+          "enjoy a traditional Sri Lankan village lunch.",
+          "optional catamaran boat ride.",
+          "visit the famous Sigiriya Lion Rock Fortress (optional climb).",
+          "enjoy beautiful countryside scenery."
+        ],
+        "overnight": "Sigiriya / Habarana"
+      },
+      {
+        "day": 3,
+        "title": "Sigiriya - Kandy",
+        "activities": [
+          "Early morning visit to Pidurangala Rock (optional).",
+          "breakfast at the hotel.",
+          "travel towards Kandy.",
+          "visit a Sri Lankan spice garden.",
+          "explore the Temple of the Sacred Tooth Relic.",
+          "enjoy a relaxing walk around Kandy Lake.",
+          "visit a Kandy viewpoint.",
+          "enjoy a traditional Kandyan cultural dance show (optional)."
+        ],
+        "overnight": "Kandy"
+      },
+      {
+        "day": 4,
+        "title": "Kandy - Nuwara Eliya",
+        "activities": [
+          "Breakfast at the hotel.",
+          "visit Royal Botanical Gardens, Peradeniya.",
+          "travel through beautiful mountain scenery.",
+          "visit a tea plantation and tea factory.",
+          "experience traditional Ceylon tea tasting.",
+          "visit Ramboda Falls (subject to route and timing).",
+          "explore Nuwara Eliya town, known as Little England.",
+          "visit Gregory Lake.",
+          "enjoy the cool climate and beautiful surroundings."
+        ],
+        "overnight": "Nuwara Eliya"
+      },
+      {
+        "day": 5,
+        "title": "Nuwara Eliya - Ella Scenic Train Journey",
+        "activities": [
+          "Early breakfast at the hotel.",
+          "transfer to Nanu Oya Railway Station.",
+          "enjoy the famous scenic train journey from Nanu Oya to Ella.",
+          "experience breathtaking views of tea plantations, mountains, waterfalls and valleys.",
+          "arrive at Ella Railway Station.",
+          "visit the famous Nine Arch Bridge (depending on train arrival time).",
+          "explore Ella town.",
+          "enjoy the beautiful mountain atmosphere."
+        ],
+        "overnight": "Ella"
+      },
+      {
+        "day": 6,
+        "title": "Ella - Yala National Park",
+        "activities": [
+          "Breakfast at the hotel.",
+          "visit Little Adam's Peak (optional hike).",
+          "visit Ravana Falls.",
+          "enjoy beautiful hill-country scenery.",
+          "depart for Yala.",
+          "enjoy an afternoon wildlife safari at Yala National Park.",
+          "look out for elephants, crocodiles, deer and leopards."
+        ],
+        "overnight": "Yala / Tissamaharama"
+      },
+      {
+        "day": 7,
+        "title": "Yala - Mirissa - Colombo / Airport",
+        "activities": [
+          "Optional early morning wildlife safari at Yala National Park.",
+          "breakfast at the hotel.",
+          "travel along the beautiful southern coastal road.",
+          "visit Weligama Beach.",
+          "see traditional stilt fishermen (subject to availability).",
+          "explore Mirissa Beach.",
+          "visit the famous Coconut Tree Hill.",
+          "optional whale watching (seasonal).",
+          "visit Galle Dutch Fort if flight timing permits.",
+          "transfer to Colombo or Bandaranaike International Airport."
+        ],
+        "overnight": null
+      }
+    ]
+  },
+  {
+    "id": "SL-10-01",
+    "slug": "sl-10-01",
+    "title": "Sri Lanka Grand Heritage & Coast Tour",
+    "days": 10,
+    "nights": 9,
+    "image": "sigiriya",
+    "categories": [
+      "Culture",
+      "Hill Country",
+      "Wildlife",
+      "Beach",
+      "City"
+    ],
+    "styles": [
+      "Adventure",
+      "Nature",
+      "Culture"
+    ],
+    "description": "Explore Sri Lanka’s heritage, mountain landscapes and wildlife, ending with a relaxing coastal journey.",
+    "route": "Negombo - Dambulla - Sigiriya - Polonnaruwa - Kandy - Nuwara Eliya - Ella - Yala - Mirissa - Galle - Bentota - Colombo",
+    "review": false,
+    "reviewNote": "",
+    "highlights": [
+      "Negombo Beach & Lagoon",
+      "Dambulla Cave Temple",
+      "Sigiriya Lion Rock Fortress",
+      "Pidurangala Rock",
+      "Ancient Polonnaruwa",
+      "Temple of the Sacred Tooth Relic",
+      "Kandy Lake",
+      "Royal Botanical Gardens",
+      "Nuwara Eliya tea plantations",
+      "Ceylon tea factory experience",
+      "Ramboda Falls",
+      "Gregory Lake",
+      "Scenic Nanu Oya-Ella train journey",
+      "Nine Arch Bridge",
+      "Little Adam's Peak",
+      "Ravana Falls",
+      "Yala National Park safari",
+      "Mirissa Beach",
+      "Coconut Tree Hill",
+      "Galle Dutch Fort",
+      "Madu River boat safari",
+      "Bentota Beach",
+      "Colombo city sightseeing"
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "title": "Arrival - Negombo",
+        "activities": [
+          "Airport pickup by our representative.",
+          "transfer to Negombo.",
+          "visit Negombo Beach.",
+          "explore the famous Negombo Fish Market (subject to operating hours).",
+          "visit St. Mary's Church.",
+          "explore the historic Dutch Canal.",
+          "optional boat ride in Negombo Lagoon.",
+          "enjoy a beautiful sunset at the beach."
+        ],
+        "overnight": "Negombo"
+      },
+      {
+        "day": 2,
+        "title": "Negombo - Dambulla - Sigiriya",
+        "activities": [
+          "Breakfast at the hotel.",
+          "depart for Sigiriya.",
+          "visit Dambulla Cave Temple (UNESCO World Heritage Site).",
+          "experience a traditional Sri Lankan village tour.",
+          "enjoy a traditional Sri Lankan village lunch.",
+          "optional catamaran boat ride.",
+          "visit Sigiriya Lion Rock Fortress (optional climb).",
+          "enjoy beautiful countryside scenery."
+        ],
+        "overnight": "Sigiriya / Habarana"
+      },
+      {
+        "day": 3,
+        "title": "Sigiriya - Polonnaruwa / Pidurangala",
+        "activities": [
+          "Early morning visit to Pidurangala Rock (optional hike).",
+          "breakfast at the hotel.",
+          "visit the ancient city of Polonnaruwa (optional).",
+          "explore the impressive ancient temples, statues and ruins.",
+          "enjoy a traditional Sri Lankan lunch.",
+          "relax at the hotel or enjoy the swimming pool."
+        ],
+        "overnight": "Sigiriya / Habarana"
+      },
+      {
+        "day": 4,
+        "title": "Sigiriya - Kandy",
+        "activities": [
+          "Breakfast at the hotel.",
+          "depart for Kandy.",
+          "visit a Sri Lankan spice garden.",
+          "visit a traditional wood carving centre.",
+          "explore the Temple of the Sacred Tooth Relic.",
+          "enjoy a relaxing walk around Kandy Lake.",
+          "visit a Kandy viewpoint.",
+          "enjoy a traditional Kandyan cultural dance show (optional)."
+        ],
+        "overnight": "Kandy"
+      },
+      {
+        "day": 5,
+        "title": "Kandy - Nuwara Eliya",
+        "activities": [
+          "Breakfast at the hotel.",
+          "visit Royal Botanical Gardens, Peradeniya.",
+          "travel through beautiful mountain scenery.",
+          "visit a tea plantation and tea factory.",
+          "experience traditional Ceylon tea tasting.",
+          "visit Ramboda Falls (subject to route and timing).",
+          "explore Nuwara Eliya town, known as Little England.",
+          "visit Gregory Lake."
+        ],
+        "overnight": "Nuwara Eliya"
+      },
+      {
+        "day": 6,
+        "title": "Nuwara Eliya - Ella Scenic Train Journey",
+        "activities": [
+          "Early breakfast at the hotel.",
+          "transfer to Nanu Oya Railway Station.",
+          "enjoy the famous scenic train journey from Nanu Oya to Ella.",
+          "experience breathtaking views of tea plantations, mountains and waterfalls.",
+          "arrive at Ella Railway Station.",
+          "visit the famous Nine Arch Bridge (depending on train arrival time).",
+          "explore Ella town.",
+          "relax and enjoy the mountain atmosphere."
+        ],
+        "overnight": "Ella"
+      },
+      {
+        "day": 7,
+        "title": "Ella - Yala National Park",
+        "activities": [
+          "Breakfast at the hotel.",
+          "visit Little Adam's Peak (optional hike).",
+          "visit Ravana Falls.",
+          "enjoy beautiful hill-country scenery.",
+          "depart for Yala.",
+          "enjoy an afternoon wildlife safari at Yala National Park.",
+          "look out for elephants, crocodiles, deer and leopards."
+        ],
+        "overnight": "Yala / Tissamaharama"
+      },
+      {
+        "day": 8,
+        "title": "Yala - Mirissa",
+        "activities": [
+          "Optional early morning wildlife safari at Yala National Park.",
+          "breakfast at the hotel.",
+          "travel along the beautiful southern coastal road.",
+          "visit Weligama Beach.",
+          "see traditional stilt fishermen (subject to availability).",
+          "explore Mirissa Beach.",
+          "visit the famous Coconut Tree Hill.",
+          "enjoy a relaxing beach evening and sunset."
+        ],
+        "overnight": "Mirissa"
+      },
+      {
+        "day": 9,
+        "title": "Mirissa - Galle - Bentota",
+        "activities": [
+          "Breakfast at the hotel.",
+          "enjoy the beautiful southern coastal drive.",
+          "visit the historic Galle Dutch Fort.",
+          "explore Galle's charming streets and colonial architecture.",
+          "visit a sea turtle conservation centre (optional).",
+          "enjoy a Madu River boat safari in Balapitiya (optional).",
+          "visit Bentota Beach.",
+          "relax and enjoy the beautiful coastal surroundings."
+        ],
+        "overnight": "Bentota"
+      },
+      {
+        "day": 10,
+        "title": "Bentota - Colombo City Tour - Airport",
+        "activities": [
+          "Breakfast at the hotel.",
+          "depart for Colombo.",
+          "visit Gangaramaya Temple.",
+          "explore Independence Square.",
+          "visit Galle Face Green.",
+          "explore Colombo Fort and Pettah Market.",
+          "optional visit to Colombo Lotus Tower.",
+          "enjoy shopping at Colombo's popular shopping centres.",
+          "transfer to Bandaranaike International Airport for departure."
+        ],
+        "overnight": null
+      }
+    ]
+  },
+  {
+    "id": "SL-12-01",
+    "slug": "sl-12-01",
+    "title": "Sri Lanka Ultimate Island Experience",
+    "days": 12,
+    "nights": 11,
+    "image": "galle",
+    "categories": [
+      "Culture",
+      "Hill Country",
+      "Wildlife",
+      "Beach",
+      "City"
+    ],
+    "styles": [
+      "Relaxed",
+      "Nature",
+      "Family"
+    ],
+    "description": "Twelve days of cultural discoveries, hill-country adventures, safari experiences and unhurried beach time.",
+    "route": "Negombo - Dambulla - Sigiriya - Polonnaruwa - Kandy - Nuwara Eliya - Ella - Yala - Mirissa - Weligama - Galle - Bentota - Colombo",
+    "review": false,
+    "reviewNote": "",
+    "highlights": [
+      "Negombo Beach & Lagoon",
+      "Dambulla Cave Temple",
+      "Sigiriya Lion Rock Fortress",
+      "Pidurangala Rock",
+      "Ancient Polonnaruwa",
+      "Temple of the Sacred Tooth Relic",
+      "Kandy Lake",
+      "Royal Botanical Gardens",
+      "Nuwara Eliya tea plantations",
+      "Ceylon tea factory experience",
+      "Ramboda Falls",
+      "Gregory Lake",
+      "Scenic Nanu Oya-Ella train journey",
+      "Nine Arch Bridge",
+      "Little Adam's Peak",
+      "Ravana Falls",
+      "Yala National Park wildlife safari",
+      "Mirissa Beach",
+      "Coconut Tree Hill",
+      "Weligama Beach",
+      "Traditional stilt fishing",
+      "Galle Dutch Fort",
+      "Galle Lighthouse",
+      "Madu River boat safari",
+      "Bentota Beach",
+      "Colombo city sightseeing"
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "title": "Arrival - Negombo",
+        "activities": [
+          "Airport pickup by our representative.",
+          "transfer to Negombo.",
+          "visit Negombo Beach.",
+          "explore the famous Negombo Fish Market (subject to operating hours).",
+          "visit St. Mary's Church.",
+          "explore the historic Dutch Canal.",
+          "optional boat ride in Negombo Lagoon.",
+          "enjoy a beautiful sunset at the beach."
+        ],
+        "overnight": "Negombo"
+      },
+      {
+        "day": 2,
+        "title": "Negombo - Dambulla - Sigiriya",
+        "activities": [
+          "Breakfast at the hotel.",
+          "depart for Sigiriya.",
+          "visit Dambulla Cave Temple (UNESCO World Heritage Site).",
+          "experience a traditional Sri Lankan village tour.",
+          "enjoy a traditional Sri Lankan village lunch.",
+          "optional catamaran boat ride.",
+          "visit the famous Sigiriya Lion Rock Fortress (optional climb).",
+          "enjoy beautiful countryside scenery."
+        ],
+        "overnight": "Sigiriya / Habarana"
+      },
+      {
+        "day": 3,
+        "title": "Sigiriya - Polonnaruwa - Pidurangala",
+        "activities": [
+          "Early morning visit to Pidurangala Rock (optional hike).",
+          "breakfast at the hotel.",
+          "visit the ancient city of Polonnaruwa (optional).",
+          "explore ancient temples, Buddha statues and historical ruins.",
+          "experience traditional Sri Lankan village life.",
+          "enjoy a relaxing afternoon at the hotel."
+        ],
+        "overnight": "Sigiriya / Habarana"
+      },
+      {
+        "day": 4,
+        "title": "Sigiriya - Kandy",
+        "activities": [
+          "Breakfast at the hotel.",
+          "depart for Kandy.",
+          "visit a Sri Lankan spice garden.",
+          "visit a traditional wood carving centre.",
+          "explore the Temple of the Sacred Tooth Relic.",
+          "enjoy a relaxing walk around Kandy Lake.",
+          "visit a Kandy viewpoint.",
+          "enjoy a traditional Kandyan cultural dance show (optional)."
+        ],
+        "overnight": "Kandy"
+      },
+      {
+        "day": 5,
+        "title": "Kandy - Nuwara Eliya",
+        "activities": [
+          "Breakfast at the hotel.",
+          "visit Royal Botanical Gardens, Peradeniya.",
+          "travel through beautiful mountain scenery.",
+          "visit a tea plantation and tea factory.",
+          "experience traditional Ceylon tea tasting.",
+          "visit Ramboda Falls.",
+          "explore Nuwara Eliya town, known as Little England.",
+          "visit Gregory Lake."
+        ],
+        "overnight": "Nuwara Eliya"
+      },
+      {
+        "day": 6,
+        "title": "Nuwara Eliya - Ella Scenic Train Journey",
+        "activities": [
+          "Early breakfast at the hotel.",
+          "transfer to Nanu Oya Railway Station.",
+          "enjoy the famous scenic train journey from Nanu Oya to Ella.",
+          "experience breathtaking views of tea plantations, mountains and waterfalls.",
+          "arrive at Ella Railway Station.",
+          "visit the famous Nine Arch Bridge (depending on train arrival time).",
+          "explore Ella town.",
+          "relax and enjoy the mountain atmosphere."
+        ],
+        "overnight": "Ella"
+      },
+      {
+        "day": 7,
+        "title": "Ella - Yala National Park",
+        "activities": [
+          "Breakfast at the hotel.",
+          "visit Little Adam's Peak (optional hike).",
+          "visit Ravana Falls.",
+          "enjoy beautiful hill-country scenery.",
+          "depart for Yala.",
+          "enjoy an afternoon wildlife safari at Yala National Park.",
+          "look out for elephants, crocodiles, deer and leopards."
+        ],
+        "overnight": "Yala / Tissamaharama"
+      },
+      {
+        "day": 8,
+        "title": "Yala - Mirissa",
+        "activities": [
+          "Optional early morning wildlife safari at Yala National Park.",
+          "breakfast at the hotel.",
+          "travel along the beautiful southern coastal road.",
+          "visit Mirissa Beach.",
+          "explore the famous Coconut Tree Hill.",
+          "enjoy the beautiful coastal atmosphere.",
+          "relax and enjoy the sunset."
+        ],
+        "overnight": "Mirissa"
+      },
+      {
+        "day": 9,
+        "title": "Mirissa - Weligama",
+        "activities": [
+          "Breakfast at the hotel.",
+          "enjoy a relaxing morning at Mirissa Beach.",
+          "optional whale watching (seasonal).",
+          "travel to Weligama.",
+          "visit Weligama Beach.",
+          "see traditional stilt fishermen (subject to availability).",
+          "enjoy the beautiful coastal scenery.",
+          "experience local beach cafés and seaside relaxation."
+        ],
+        "overnight": "Weligama / Mirissa"
+      },
+      {
+        "day": 10,
+        "title": "Weligama - Galle",
+        "activities": [
+          "Breakfast at the hotel.",
+          "depart for Galle.",
+          "explore the historic Galle Dutch Fort (UNESCO World Heritage Site).",
+          "walk through charming colonial streets.",
+          "visit the Galle Lighthouse.",
+          "explore local shops and cafés.",
+          "visit a sea turtle conservation centre (optional).",
+          "enjoy a beautiful coastal sunset."
+        ],
+        "overnight": "Galle / Unawatuna"
+      },
+      {
+        "day": 11,
+        "title": "Galle - Bentota",
+        "activities": [
+          "Breakfast at the hotel.",
+          "travel towards Bentota along the beautiful coastal road.",
+          "enjoy a Madu River boat safari in Balapitiya (optional).",
+          "visit a sea turtle conservation centre.",
+          "explore Bentota Beach.",
+          "enjoy beach relaxation and water activities (optional)."
+        ],
+        "overnight": "Bentota"
+      },
+      {
+        "day": 12,
+        "title": "Bentota - Colombo City Tour - Departure",
+        "activities": [
+          "Breakfast at the hotel.",
+          "depart for Colombo.",
+          "visit Gangaramaya Temple.",
+          "explore Independence Square.",
+          "visit Galle Face Green.",
+          "explore Colombo Fort and Pettah Market.",
+          "optional visit to Colombo Lotus Tower.",
+          "enjoy shopping at Colombo's popular shopping centres.",
+          "transfer to Bandaranaike International Airport for departure."
+        ],
+        "overnight": null
+      }
+    ]
+  },
+  {
+    "id": "SL-14-01",
+    "slug": "sl-14-01",
+    "title": "Sri Lanka Extended Island Discovery",
+    "days": 14,
+    "nights": 13,
+    "image": "tea",
+    "categories": [
+      "Culture",
+      "Hill Country",
+      "Wildlife",
+      "Beach",
+      "City"
+    ],
+    "styles": [
+      "Relaxed",
+      "Nature",
+      "Family"
+    ],
+    "description": "A two-week island journey, with extra time in Kandy and Ella before exploring the southern coast.",
+    "route": "Negombo - Dambulla - Sigiriya - Polonnaruwa - Kandy - Nuwara Eliya - Ella - Yala - Mirissa - Weligama - Galle - Bentota - Colombo",
+    "review": false,
+    "reviewNote": "",
+    "highlights": [
+      "Negombo Beach & Lagoon",
+      "Dambulla Cave Temple",
+      "Sigiriya Lion Rock Fortress",
+      "Pidurangala Rock",
+      "Ancient Polonnaruwa",
+      "Temple of the Sacred Tooth Relic",
+      "Kandy Lake",
+      "Royal Botanical Gardens",
+      "Nuwara Eliya tea plantations",
+      "Ceylon tea factory experience",
+      "Ramboda Falls",
+      "Gregory Lake",
+      "Scenic Nanu Oya-Ella train journey",
+      "Nine Arch Bridge",
+      "Little Adam's Peak",
+      "Ravana Falls",
+      "Yala National Park wildlife safari",
+      "Mirissa Beach",
+      "Coconut Tree Hill",
+      "Weligama Beach",
+      "Traditional stilt fishing",
+      "Galle Dutch Fort",
+      "Galle Lighthouse",
+      "Madu River boat safari",
+      "Bentota Beach",
+      "Colombo city sightseeing"
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "title": "Arrival - Negombo",
+        "activities": [
+          "Airport pickup by our representative.",
+          "transfer to Negombo.",
+          "visit Negombo Beach.",
+          "explore the famous Negombo Fish Market (subject to operating hours).",
+          "visit St. Mary's Church.",
+          "explore the historic Dutch Canal.",
+          "optional boat ride in Negombo Lagoon.",
+          "enjoy a beautiful sunset at the beach."
+        ],
+        "overnight": "Negombo"
+      },
+      {
+        "day": 2,
+        "title": "Negombo - Dambulla - Sigiriya",
+        "activities": [
+          "Breakfast at the hotel.",
+          "depart for Sigiriya.",
+          "visit Dambulla Cave Temple (UNESCO World Heritage Site).",
+          "experience a traditional Sri Lankan village tour.",
+          "enjoy a traditional village lunch.",
+          "optional catamaran boat ride.",
+          "visit the famous Sigiriya Lion Rock Fortress (optional climb)."
+        ],
+        "overnight": "Sigiriya / Habarana"
+      },
+      {
+        "day": 3,
+        "title": "Sigiriya - Polonnaruwa - Pidurangala",
+        "activities": [
+          "Early morning visit to Pidurangala Rock (optional hike).",
+          "breakfast at the hotel.",
+          "visit the ancient city of Polonnaruwa.",
+          "explore ancient temples, Buddha statues and historical ruins.",
+          "enjoy a traditional Sri Lankan lunch.",
+          "relax at the hotel."
+        ],
+        "overnight": "Sigiriya / Habarana"
+      },
+      {
+        "day": 4,
+        "title": "Sigiriya - Kandy",
+        "activities": [
+          "Breakfast at the hotel.",
+          "depart for Kandy.",
+          "visit a Sri Lankan spice garden.",
+          "visit a traditional wood carving centre.",
+          "explore the Temple of the Sacred Tooth Relic.",
+          "enjoy a walk around Kandy Lake.",
+          "visit a Kandy viewpoint.",
+          "enjoy a traditional Kandyan cultural dance show (optional)."
+        ],
+        "overnight": "Kandy"
+      },
+      {
+        "day": 5,
+        "title": "Kandy City & Cultural Experience",
+        "activities": [
+          "Breakfast at the hotel.",
+          "visit Royal Botanical Gardens, Peradeniya.",
+          "explore Kandy city.",
+          "visit a traditional gem museum.",
+          "enjoy a scenic viewpoint overlooking Kandy.",
+          "experience Sri Lankan culture and local shopping.",
+          "enjoy a relaxing evening."
+        ],
+        "overnight": "Kandy"
+      },
+      {
+        "day": 6,
+        "title": "Kandy - Nuwara Eliya",
+        "activities": [
+          "Breakfast at the hotel.",
+          "depart for Nuwara Eliya.",
+          "enjoy beautiful mountain scenery.",
+          "visit a tea plantation and tea factory.",
+          "experience traditional Ceylon tea tasting.",
+          "visit Ramboda Falls.",
+          "explore Nuwara Eliya town, known as Little England.",
+          "visit Gregory Lake."
+        ],
+        "overnight": "Nuwara Eliya"
+      },
+      {
+        "day": 7,
+        "title": "Nuwara Eliya - Ella Scenic Train Journey",
+        "activities": [
+          "Early breakfast at the hotel.",
+          "transfer to Nanu Oya Railway Station.",
+          "enjoy the famous scenic train journey from Nanu Oya to Ella.",
+          "experience breathtaking views of tea plantations, mountains and waterfalls.",
+          "arrive at Ella Railway Station.",
+          "visit the famous Nine Arch Bridge (depending on train arrival time).",
+          "explore Ella town.",
+          "enjoy the beautiful mountain atmosphere."
+        ],
+        "overnight": "Ella"
+      },
+      {
+        "day": 8,
+        "title": "Ella Exploration",
+        "activities": [
+          "Breakfast at the hotel.",
+          "visit Little Adam's Peak (optional hike).",
+          "explore the famous Nine Arch Bridge if not visited on Day 07.",
+          "visit Ravana Falls.",
+          "enjoy beautiful mountain and tea plantation views.",
+          "explore Ella town and local cafés.",
+          "enjoy a relaxing evening."
+        ],
+        "overnight": "Ella"
+      },
+      {
+        "day": 9,
+        "title": "Ella - Yala National Park",
+        "activities": [
+          "Breakfast at the hotel.",
+          "enjoy the scenic drive towards Yala.",
+          "visit Buduruwagala Temple (optional, depending on route).",
+          "arrive in Yala / Tissamaharama.",
+          "enjoy an afternoon wildlife safari at Yala National Park.",
+          "look out for elephants, crocodiles, deer and leopards."
+        ],
+        "overnight": "Yala / Tissamaharama"
+      },
+      {
+        "day": 10,
+        "title": "Yala - Mirissa",
+        "activities": [
+          "Optional early morning wildlife safari at Yala National Park.",
+          "breakfast at the hotel.",
+          "travel along the beautiful southern coastal road.",
+          "visit Mirissa Beach.",
+          "explore the famous Coconut Tree Hill.",
+          "enjoy a relaxing beach afternoon.",
+          "experience the beautiful coastal sunset."
+        ],
+        "overnight": "Mirissa"
+      },
+      {
+        "day": 11,
+        "title": "Mirissa - Weligama",
+        "activities": [
+          "Breakfast at the hotel.",
+          "enjoy a relaxing morning at Mirissa Beach.",
+          "optional whale watching (seasonal).",
+          "travel to Weligama.",
+          "visit Weligama Beach.",
+          "see traditional stilt fishermen (subject to availability).",
+          "explore local beach cafés.",
+          "enjoy beach relaxation and seaside activities."
+        ],
+        "overnight": "Weligama / Mirissa"
+      },
+      {
+        "day": 12,
+        "title": "Weligama - Galle",
+        "activities": [
+          "Breakfast at the hotel.",
+          "depart for Galle.",
+          "explore the historic Galle Dutch Fort (UNESCO World Heritage Site).",
+          "visit the famous Galle Lighthouse.",
+          "explore colonial streets, local shops and cafés.",
+          "visit a sea turtle conservation centre (optional).",
+          "enjoy a beautiful coastal sunset."
+        ],
+        "overnight": "Galle / Unawatuna"
+      },
+      {
+        "day": 13,
+        "title": "Galle - Bentota",
+        "activities": [
+          "Breakfast at the hotel.",
+          "travel towards Bentota along the beautiful coastal road.",
+          "enjoy an optional Madu River boat safari in Balapitiya.",
+          "visit a sea turtle conservation centre.",
+          "explore Bentota Beach.",
+          "enjoy optional water sports.",
+          "relax and enjoy the beautiful beach surroundings."
+        ],
+        "overnight": "Bentota"
+      },
+      {
+        "day": 14,
+        "title": "Bentota - Colombo City Tour - Departure",
+        "activities": [
+          "Breakfast at the hotel.",
+          "depart for Colombo.",
+          "visit Gangaramaya Temple.",
+          "explore Independence Square.",
+          "visit Galle Face Green.",
+          "explore Colombo Fort and Pettah Market.",
+          "optional visit to Colombo Lotus Tower.",
+          "enjoy shopping at Colombo's popular shopping centres.",
+          "transfer to Bandaranaike International Airport for departure."
+        ],
+        "overnight": null
+      }
+    ]
+  }
+]
