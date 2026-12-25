@@ -1,0 +1,63 @@
+(() => {
+  'use strict';
+  const q=(s,r=document)=>r.querySelector(s), qa=(s,r=document)=>[...r.querySelectorAll(s)];
+  const menu=q('.menu-toggle'), nav=q('.nav-links');
+  if(menu&&nav){
+    menu.addEventListener('click',()=>{const open=nav.classList.toggle('open');menu.setAttribute('aria-expanded',String(open));menu.setAttribute('aria-label',open?'Close menu':'Open menu');menu.textContent=open?'×':'☰'});
+    qa('a',nav).forEach(a=>a.addEventListener('click',()=>{nav.classList.remove('open');menu.setAttribute('aria-expanded','false');menu.setAttribute('aria-label','Open menu');menu.textContent='☰'}));
+  }
+  const grid=q('#tour-grid');
+  if(grid){
+    const cards=qa('.tour-card',grid), category=q('#tour-category'), duration=q('#tour-duration'), style=q('#tour-style'),
+    count=q('#tour-count'), more=q('#show-more'), empty=q('#empty-state'), reset=q('#reset-filters');
+    let dest='',limit=6;
+    function apply(){
+      const cat=category.value, dur=duration.value, styl=style.value;
+      const active=!!(cat||dur||styl||dest);
+      const matching=cards.filter(c=>(!cat||c.dataset.cats.split('|').includes(cat))&&(!dur||c.dataset.days===dur)&&(!styl||c.dataset.styles.split('|').includes(styl))&&(!dest||c.dataset.search.includes(dest.toLowerCase())));
+      const visible=matching.slice(0,active?matching.length:limit);
+      const set=new Set(visible);
+      cards.forEach(c=>c.hidden=!set.has(c));
+      empty.hidden=matching.length!==0;
+      count.textContent=(dest?dest+' · ':'')+(matching.length?('Showing '+visible.length+' of '+matching.length+' '+(matching.length===1?'tour':'tours')):'0 matching tours');
+      reset.hidden=!active;
+      more.hidden=active||matching.length<=limit;
+      if(!more.hidden)more.textContent='View all '+matching.length+' packages';
+      qa('[data-filter]').forEach(b=>{const selected=b.dataset.filter===cat&&!dest;b.classList.toggle('active',selected);b.setAttribute('aria-pressed',String(selected));});
+    }
+    function clear(){category.value='';duration.value='';style.value='';dest='';limit=6;apply()}
+    function gotoTours(){q('#tours').scrollIntoView({behavior:'smooth',block:'start'});}
+    q('#tour-finder').addEventListener('submit',e=>{e.preventDefault();dest='';apply();gotoTours()});
+    qa('[data-filter]').forEach(b=>b.addEventListener('click',()=>{category.value=b.dataset.filter;dest='';limit=6;apply()}));
+    qa('[data-category]').forEach(b=>b.addEventListener('click',()=>{clear();category.value=b.dataset.category;apply();gotoTours()}));
+    qa('[data-destination]').forEach(b=>b.addEventListener('click',()=>{clear();dest=b.dataset.destination;apply();gotoTours()}));
+    reset.addEventListener('click',clear);qa('[data-reset]').forEach(b=>b.addEventListener('click',clear));
+    more.addEventListener('click',()=>{limit=cards.length;apply()});
+    apply();
+  }
+  const dialog=q('#enquiry-dialog'), form=q('#enquiry-form'), out=q('#enquiry-output'), copy=q('#copy-enquiry');
+  let draft='';
+  function openEnquiry(id){q('#enquiry-tour').value=id||'';out.hidden=true;copy.hidden=true;draft=''; dialog.showModal();q('#enquiry-tour').focus()}
+  qa('[data-enquiry]').forEach(b=>b.addEventListener('click',()=>openEnquiry(b.dataset.enquiry)));
+  if(dialog){
+    q('.modal-close',dialog).addEventListener('click',()=>dialog.close());
+    dialog.addEventListener('click',e=>{if(e.target===dialog){const r=dialog.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)dialog.close()}});
+    form.addEventListener('submit',e=>{
+      e.preventDefault();
+      const f=new FormData(form);const select=q('#enquiry-tour');
+      draft=['Almora Travels — Tour Enquiry', 'Preferred tour: '+select.options[select.selectedIndex].textContent, 'Travel date: '+(f.get('date')||'To be decided'), 'Adults: '+f.get('adults'), 'Children: '+(f.get('children')||'0'), 'Preferences: '+(String(f.get('preferences')||'').trim()||'Not specified'), '', 'Preview draft only. No booking or enquiry has been submitted.'].join('\n');
+      out.textContent=draft;out.hidden=false;copy.hidden=false;copy.textContent='Copy draft'
+    });
+    copy.addEventListener('click',async()=>{
+      try{await navigator.clipboard.writeText(draft);copy.textContent='Copied'}catch(e){const txt=document.createElement('textarea');txt.value=draft;txt.style.position='fixed';txt.style.opacity='0';dialog.append(txt);txt.select();try{document.execCommand('copy');copy.textContent='Copied'}catch{copy.textContent='Select the draft to copy'}txt.remove()}
+    });
+  }
+  const toggle=q('#toggle-days');
+  if(toggle){
+    const days=qa('.day-card');
+    function label(){toggle.textContent=days.every(d=>d.open)?'Collapse all days':'Expand all days'}
+    toggle.addEventListener('click',()=>{const open=!days.every(d=>d.open);days.forEach(d=>d.open=open);label()});
+    days.forEach(d=>d.addEventListener('toggle',label));label();
+  }
+  const top=q('.top-btn');if(top){const update=()=>top.hidden=window.scrollY<500;window.addEventListener('scroll',update,{passive:true});top.addEventListener('click',()=>window.scrollTo({top:0,behavior:'smooth'}));update()}
+})();
